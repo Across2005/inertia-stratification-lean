@@ -14,7 +14,7 @@ Local Theory at Singularities, and the Three-Region Theorem*）配套的形式�
 
 ## 验证状态
 
-- 工具链：Lean 4.36.0（commit 611c117b，Release），Lake 5.0.0。
+- 工具链：Lean 4.36.0（commit 611c117b，Release），Lake 5.0.0；本机现有的 Lean 4.35.0-rc2 下亦复核通过（退出码 0）。
 - 复现：在本目录执行 `lean Quadric.lean`，无输出即通过。
 - 核验方式：全部为有限可判定陈述，由 Lean 内核的 `decide` 反射核验。
 

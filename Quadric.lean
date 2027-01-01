@@ -1,7 +1,8 @@
 /-
 二次型零等值面判准的形式化（自包含，不依赖 Mathlib）
 
-状态：完整代码，全文无未证占位；已用 Lean 4.36.0 编译通过（退出码 0）。
+状态：完整代码，全文无未证占位；已用 Lean 4.36.0 编译通过（退出码 0），
+本机现有工具链 Lean 4.35.0-rc2 下复核亦退出码 0。
 验证命令：lean Quadric.lean
 
 三层分类（machine-checked / placeholder / cited inputs）：
