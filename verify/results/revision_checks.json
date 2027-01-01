@@ -1,4 +1,20 @@
 {
+  "tangent_cone_converse": {
+    "det": "x**3 - x*y**2",
+    "factor": "x*(x - y)*(x + y)",
+    "real_roots_y_eq_1": [
+      "-1",
+      "0",
+      "1"
+    ],
+    "diagonal_forms": [
+      "x",
+      "-x + y",
+      "-x - y"
+    ],
+    "positive_combination_identity": "2*x + (y-x) + (-x-y) = 0",
+    "no_definite_member": true
+  },
   "sector_jump": {
     "j": 1,
     "in_Chat": [

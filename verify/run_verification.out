@@ -128,6 +128,7 @@ PASS  Table 5 row (k=2, j=1, nonsingular M2) [reviewer_matrix]: det = -t**3, m0 
 PASS  Table 5 row (k=2, j=1, nonsingular M2) [coordinate_relabelling]: det = -t**3, m0 = 3, d = 1, M2 = ['1'], in(Chat) = [1, 0, 0]
 PASS  both the reviewer's exact B (B_33=1, B_14=B_41=1) and its coordinate relabelling give m0=3, d=1, m0+d=4=2k
 PASS  all 16 (k, j, inertia of Chat) combinations of the ten rows of Table 5 are realized by certified witnesses on certified root-free intervals
+PASS  corank-three counterexample (C1=diag(1,-1,-1), C2=diag(0,1,-1)): three distinct real tangent lines but no definite member (2*x+(y-x)+(-x-y)=0)
 PASS  pair exhaustiveness for k <= 3: symbolic proof det(M_2) = 0 identically for k=3, j=2,3, so Table 5 covers exactly the admissible (k, j) pairs
 
 === Appendix D - unit tests for singularity_local.py (Listing D.5)

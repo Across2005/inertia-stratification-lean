@@ -231,8 +231,40 @@ def table5_pair_exhaustiveness():
             "n_table5_rows": len(TABLE5_ROWS), "n_inertia_classes": len(WITNESSES)}
 
 
+
+def tangent_cone_converse():
+    """Verify the counterexample to the converse of the sufficient condition:
+    three real tangent lines without a definite member in the kernel pencil."""
+    x, y = sp.symbols("x y")
+    C1 = sp.diag(1, -1, -1)
+    C2 = sp.diag(0, 1, -1)
+    C = x * C1 + y * C2
+    q = sp.expand(C.det())
+    assert q == x ** 3 - x * y ** 2
+    # chart y = 1: det(x C1 + C2) = x^3 - x has three distinct integer roots -1,0,1
+    g = sp.Poly(sp.expand((x * C1 + 1 * C2).det()), x, domain=sp.QQ)
+    roots = sorted(r for r in g.all_roots() if r.is_real)
+    assert roots == [-1, 0, 1], roots
+    # point at infinity of direction space [1:0]: C(1,0) nonsingular
+    assert (1 * C1 + 0 * C2).det() != 0
+    # positive combination identity rules out both positive and negative definite members:
+    # 2*x + (y - x) + (-x - y) = 0 identically, so diagonal entries cannot all be >0 or all <0
+    assert sp.expand(2 * x + (y - x) + (-x - y)) == 0
+    # diagonal entries are x, y-x, -x-y on the diagonal of C(x,y)
+    assert [C[i, i] for i in range(3)] == [x, y - x, -x - y]
+    # forward direction check: with positive definite C1 the three zeros are real
+    D1 = sp.diag(1, 1, 1)
+    D2 = sp.diag(1, -2, 4)
+    gd = sp.Poly(sp.expand((x * D1 + y * D2).subs(y, 1).det()), x, domain=sp.QQ)
+    r_d = [r for r in gd.all_roots() if r.is_real]
+    assert len(r_d) == 3
+    return {"det": str(q), "factor": str(sp.factor(q)), "real_roots_y_eq_1": [str(r) for r in roots],
+            "diagonal_forms": [str(C[i, i]) for i in range(3)],
+            "positive_combination_identity": "2*x + (y-x) + (-x-y) = 0", "no_definite_member": True}
+
 def run():
     return {
+        "tangent_cone_converse": tangent_cone_converse(),
         "sector_jump": sector_jump_config(),
         "singular_m2": singular_m2_config(),
         "row_2_1": row_2_1_configs(),

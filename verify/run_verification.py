@@ -312,6 +312,9 @@ check(len(rev["row_2_1"]) == 2 and all(r["d"] == 1 and r["m0"] == 3 for r in rev
 check(len(rev["table5_witnesses"]) == 16,
       "all 16 (k, j, inertia of Chat) combinations of the ten rows of Table 5 are realized by certified witnesses on certified root-free intervals")
 exh = rev["table5_exhaustiveness"]
+tc = rev["tangent_cone_converse"]
+check(tc["no_definite_member"] and tc["real_roots_y_eq_1"] == ["-1", "0", "1"],
+      "corank-three counterexample (C1=diag(1,-1,-1), C2=diag(0,1,-1)): three distinct real tangent lines but no definite member (2*x+(y-x)+(-x-y)=0)")
 check(exh["n_table5_rows"] == 10 and exh["symbolic_zero_determinants"] == {"j=2_det_M2": "0", "j=3_det_M2": "0"},
       "pair exhaustiveness for k <= 3: symbolic proof det(M_2) = 0 identically for k=3, j=2,3, so Table 5 covers exactly the admissible (k, j) pairs")
 
