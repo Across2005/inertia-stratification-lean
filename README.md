@@ -71,10 +71,11 @@ Apache License 2.0，见 `LICENSE`。
 ## Citation and identifier
 
 - Paper page (aiXiv): <https://aixiv.online/abs/2701.00087>
-- PDF of the deposited version: <https://aixiv.online/pdf/2701.00087v1>
-- LaTeX source of the deposited version: <https://aixiv.online/src/2701.00087v1>
+- PDF of the deposited version: <https://aixiv.online/pdf/2701.00087v2>
+- LaTeX source of the deposited version: <https://aixiv.online/src/2701.00087v2>
 - BibTeX: <https://aixiv.online/bibtex/2701.00087>
-- Deposited version: v1; content hash of the deposited LaTeX source: `sha256:4a32d02a6ea017d424f479f9a595d803d6a4fa16eb2b7a0f9726dd27e5e7fe8b`
+- Deposited version: v2; content hash of the deposited LaTeX source: `sha256:3958ce02b8cf7134e39df8ddb71e1daa885ab38ced49f3c37617bd386e35a3a7`
+- Earlier deposited version: v1, `sha256:4a32d02a6ea017d424f479f9a595d803d6a4fa16eb2b7a0f9726dd27e5e7fe8b` (2027-01-01T08:25:24Z)
 - Primary category: math.AG
 
 aiXiv 提供的 BibTeX 原文：
@@ -93,4 +94,8 @@ aiXiv 提供的 BibTeX 原文：
 ```
 
 说明：aiXiv 记录目前不暴露 DOI 字段，标识即 aiXiv 号 `2701.00087`；版本哈希是所存 LaTeX 字节的不可变凭据，
-其覆盖范围为所存源码字节（`hash_covers: latex-source-bytes`），提交时刻为 2027-01-01T08:25:24Z。本仓库不编造 DOI。
+其覆盖范围为所存源码字节（`hash_covers: latex-source-bytes`），v2 的提交时刻为 2027-01-01T08:51:45Z。本仓库不编造 DOI。
+
+v2 是对 v1 审读意见的逐条修订版：定理 6.2(ii) 的扇区惯性公式、命题 6.8 关于奇异 Schur 补项的断言、
+命题 2.5 的射影型判定、摘要与引言中缺少假设的陈述、第八节关于实分支数的结论，以及六条著录错误，
+均按审读意见修正；两份新增构型（扇区跃迁与奇异 Schur 补项）已写入论文并由 `verify/run_verification.py` 复算。

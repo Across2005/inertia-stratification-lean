@@ -25,10 +25,11 @@ check.
 |---|---|---|
 | 3 | arithmetic genus $g_k = 1 + 2^{k-1}(k-2)$ and degree $2^k$, read off the Hilbert function of the complete intersection | `modules/genus_ci.py` |
 | 2 | pivot certificates: Sturm cross-validation on 400 random matrices, replay of every certificate, eigenvalue side check on 299 matrices | `modules/cross_validate.py` with `modules/quadric_classify/` |
-| 4 | the crossing-jump formula on thirteen rational examples of order four (root multiplicity $k+j$, jump $(\Delta p,-\Delta p,0)$) and the two excluded configurations | `modules/local_jump.py` |
+| 4 | the crossing-jump formula on thirteen rational examples of order four (root multiplicity $k+j$, jump $(\Delta p,-\Delta p,0)$), and the two configurations not covered by the table | `modules/local_jump.py` |
+| 4 | the two configurations that pin down the revised statements: the sector jump governed by $D\|_{K_2}$ rather than by $\widehat{C}$, and the singular $M_2$ case with $\det(A^{*}+tB)=-t^{3}$, multiplicity $3$ and jump magnitude $1$ | `run_verification.py` |
 | 4 | tangent cones at corank-three singularities: the local leading form and the crossing jumps along six directions | `modules/singularity_corank3.py` |
 | 4 | the $(2,2)$ pencil example: degree-12 ambient discriminant with 10 real roots, $D_{1,0} = 4(s-t)^2(s^2-6st+t^2)$, the unique singularity $((1:1),(1:2))$ and its Hessian determinant 16 | `modules/search_seg_example.py`, `modules/seg_re2.py` |
-| 7 | the hyperbolic net $W = \mathrm{span}\{I, D, R\}$: smooth irreducible quartic discriminant, four simple real points on every line through $[I]$, the chord reading, the Cayley octad without real points | `modules/hyperbolic_net.py` |
+| 7 | the hyperbolic net $W = \mathrm{span}\{I, D, R\}$: smooth irreducible quartic discriminant, smoothness certified on each of the three affine charts $z=1$, $y=1$, $x=1$, four simple real points on every line through $[I]$, the chord reading, the Cayley octad without real points | `modules/hyperbolic_net.py` |
 | 8 | the inertia filtration, the $E^2$ page, the vanishing of all differentials, and the two independent checks | `modules/spectral_sequence.py` |
 | 5 | the real type of the discriminant curve for five rational nets | `modules/real_type.py` |
 

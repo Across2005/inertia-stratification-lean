@@ -71,14 +71,17 @@ def certified_inertia(M):
 def is_smooth(f):
     """三元齐次式 f 的射影曲线是否光滑。
 
-    三个偏导在仿射图 z=1 上无公共零点，当且仅当其 Groebner 基为 {1}。
+    射影平面由三个仿射图 z=1、y=1、x=1 覆盖；曲线在其中一个图上奇异，
+    当且仅当三个偏导在该图上有公共零点，即该图上三个偏导的 Groebner 基不为 {1}。
+    因此三个图上的 Groebner 基都为 {1} 时，曲线在射影平面上处处光滑。
     """
-    fx = sp.diff(f, X).subs(Z, 1)
-    fy = sp.diff(f, Y).subs(Z, 1)
-    fz = sp.diff(f, Z).subs(Z, 1)
-    G = sp.groebner([fx, fy, fz], X, Y, order="lex", domain="QQ")
-    basis = [str(g) for g in G]
-    return basis == ["1"], basis
+    parts = []
+    for fixed, rest in ((Z, (X, Y)), (Y, (X, Z)), (X, (Y, Z))):
+        subs = {fixed: 1}
+        gens = [sp.diff(f, v).subs(subs) for v in (X, Y, Z)]
+        G = sp.groebner(gens, rest[0], rest[1], order="lex", domain="QQ")
+        parts.append([str(g.as_expr()) for g in G.polys])
+    return all(part == ["1"] for part in parts), parts
 
 
 def is_irreducible(f):

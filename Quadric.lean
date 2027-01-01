@@ -26,6 +26,7 @@
 论文预印本见 README 末尾的 aiXiv 引用与标识一节。
 -/
 
+namespace Quadric
 /-- 主元块贡献的符号：正、负、零。 -/
 inductive Sign where
   | pos

@@ -89,5 +89,10 @@ PASS  net seed-20261206    smooth=True components=2 pseudolines=0 isolated=0
 PASS  net seed-20261207    smooth=True components=2 pseudolines=0 isolated=0
 PASS  net seed-20261208    smooth=True components=2 pseudolines=0 isolated=0
 
+=== Section 4 - the two configurations that pin down the revised statements
+PASS  sector configuration: j = 1 and the inertia of Chat = (2, 0, 0), so the retired formula p(Chat) - m(Chat) would give |dp| = 2
+PASS  sector configuration: the sector jump is |dp| = 1, governed by D|K2 = [1]; this is the revised Theorem 6.2(ii)
+PASS  singular M2 configuration: the multiplicity is 3 and the jump magnitude is 1, so m0 + d = 4 > 2k and the determinant does not vanish identically; this is the revised Proposition 6.8
+
 === summary
 all checks passed

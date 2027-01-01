@@ -87,9 +87,9 @@ check(cv["scipy_side_mismatches"] == 0,
 
 # -------------------------------------------------------- 3 crossing jump
 head("Section 4 - the crossing-jump formula (thirteen rational examples)")
-import local_jump
+import local_jump as ljmod
 
-lj = local_jump.run()
+lj = ljmod.run()
 cases = lj["cases"]
 check(len(verified_count := [c for c in cases if c["status"] == "verified"]) == 13,
       "thirteen crossing-jump examples are verified (paper: thirteen examples)")
@@ -214,6 +214,48 @@ for n in rt["nets"]:
                            and n["isolated_points"] == 0))
     check(ok, "net %-16s smooth=%s components=%s pseudolines=%s isolated=%s"
           % (n["name"], n["smooth"], n["components"], n["pseudolines"], n["isolated_points"]))
+
+# ------------------------------------------------------ revision checks
+head("Section 4 - the two configurations that pin down the revised statements")
+A3 = sp.diag(1, 0, 0, 0)
+C1 = sp.diag(1, 0, 0)
+C2 = sp.diag(0, 1, 1)
+
+
+def _block_symmetric(C):
+    k = C.rows
+    n = 4
+    M = [[sp.Integer(0)] * n for _ in range(n)]
+    for i in range(k):
+        for j in range(k):
+            M[n - k + i][n - k + j] = sp.Rational(C[i, j])
+    return sp.Matrix(M)
+
+
+_P, _K, _Acomp, _B11, _B12, _B21, _B22 = ljmod.block_decomposition(A3, _block_symmetric(C2))
+_C = _B22
+_j = 3 - _C.rank()
+_Chat = _C[1:, 1:]
+_eps = sp.Rational(1, 100)
+_iplus = ljmod.inertia(_eps * C1 + C2)
+_iminus = ljmod.inertia(-_eps * C1 + C2)
+_sector = _iplus[0] - _iminus[0]
+check(_j == 1 and ljmod.inertia(_Chat) == (2, 0, 0),
+      "sector configuration: j = 1 and the inertia of Chat = (2, 0, 0), so the retired formula p(Chat) - m(Chat) would give |dp| = 2")
+check(abs(_sector) == 1,
+      "sector configuration: the sector jump is |dp| = 1, governed by D|K2 = [1]; this is the revised Theorem 6.2(ii)")
+_Astar = sp.diag(1, -1, 0, 1)
+_Bmat = sp.zeros(4)
+_Bmat[0, 0] = 1
+_Bmat[0, 2] = _Bmat[2, 0] = 1
+_Bmat[1, 2] = _Bmat[2, 1] = 1
+_t = sp.symbols("t")
+_det = sp.expand((_Astar + _t * _Bmat).det())
+_mult = min(m[0][0] for m in sp.Poly(_det, _t).terms())
+_ip = ljmod.inertia(_Astar + _eps * _Bmat)
+_im = ljmod.inertia(_Astar - _eps * _Bmat)
+check(_mult == 3 and _ip == (3, 1, 0) and _im == (2, 2, 0) and _mult + abs(_ip[0] - _im[0]) > 2,
+      "singular M2 configuration: the multiplicity is 3 and the jump magnitude is 1, so m0 + d = 4 > 2k and the determinant does not vanish identically; this is the revised Proposition 6.8")
 
 # ------------------------------------------------------------- summary
 print("\n=== summary")
