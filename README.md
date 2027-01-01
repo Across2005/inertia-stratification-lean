@@ -3,8 +3,13 @@
 # Inertia Stratification of Quadratic Forms, Pencils and Nets — Lean Formalization
 
 本仓库收录论文《二次型、束与网的惯性分层及奇点局部理论》
-（*Inertia Stratification of Quadratic Forms, Pencils and Nets with a Local Theory at Singularities*）
-配套的形式化代码。其中经过 Lean 机器验证的部分为 **Quadric.lean**，
+（*Inertia Stratification of Quadratic Forms, Pencils and Nets with a Local Theory at Singularities*，
+英文稿题名 *From a Single Quadratic Form to Pencils and Nets of Quadratic Forms: Inertia Stratification,
+Local Theory at Singularities, and the Three-Region Theorem*）配套的形式化代码与核验脚本。
+
+**论文预印本 / Preprint：<https://aixiv.online/abs/2701.00087>**
+
+其中经过 Lean 机器验证的部分为 **Quadric.lean**，
 自包含、不依赖 Mathlib、无 `sorry`、无 `admit`、无 `axiom`，在 Lean 4.36.0 下编译退出码 0、零错误零警告。
 
 ## 验证状态
@@ -13,7 +18,7 @@
 - 复现：在本目录执行 `lean Quadric.lean`，无输出即通过。
 - 核验方式：全部为有限可判定陈述，由 Lean 内核的 `decide` 反射核验。
 
-## 已形式化的内容
+## 已形式化的内容（machine-checked）
 
 1. 主元证书的符号累加与惯性三元组的一致性（计数引理、三元组求和引理）。
 2. 配方（完成平方）在自然数上的展开恒等式。
@@ -25,18 +30,35 @@
 
 详细的覆盖范围与排除项见 `SCOPE.md`。
 
-## 未形式化的内容（重要）
+## 未形式化的内容（placeholder 层为空）
 
 - 论文主定理 4.1（局部首项与切锥）与 5.1（双曲网的三分支定理）依赖特征值连续性与实代数几何，未在本仓库形式化，也未经机器验证。
 - 「合同变换保持惯性」由 Sylvester 惯性定律承担，该定律未在此形式化；证书重放只核验「按主元序列累加出的符号计数等于所记惯性三元组」，不直接推出类型结论。
 - 多项式环上的一般恒等式只在样本点上核验，一般结论由论文证明承担。
 
-因此本仓库的形式化范围是「表的层面」，不是对论文主定理的完整机器验证。任何引用应据此表述。
+本仓库不含论文任何连续统命题的机器证明，也不用 `True` 陈述的形式充当连续统命题的占位证明；
+上面的主定理既没有被形式化，也没有被以任何形式断言为已验证。任何引用应据此表述。
+
+## 引述的输入（cited inputs）
+
+- Sylvester 惯性定律：合同变换保持惯性三元组，由论文承担。
+- 论文中的证明：奇点处的穿越跃迁公式、亏秩二与亏秩三的局部型、双曲网的三分支定理、惯性滤链与谱序列读数，全部由论文的证明承担，不由本仓库承担。
+
+## 数值核验脚本（verify/）
+
+论文中「已核验」的每一个数值结论都由随仓库存放的脚本重新计算：
+
+- `verify/run_verification.py`：从仓库根目录运行，退出码 0 表示全部通过；所存输出为 `verify/run_verification.out`。
+- `verify/modules/`：精确有理算术模块（合同消去与证书复算、穿越跃迁算例、亏秩三切锥、(2,2) 束算例、双曲网、滤链与谱序列、一般网实型判定）。
+- `verify/results/`：各模块写出的 JSON 结果。
+- `verify/README.md`：脚本与论文各节、各表之间的对应关系。
+
+复现要求：Python 3.14 与 sympy 1.14（另需 numpy 2.5，scipy 用于特征值一侧的对照核验）。
 
 ## 未纳入本仓库的文件
 
 - `Inertia.lean`：早期依赖 Mathlib 的草案，含 `sorry` 占位，已由 Quadric.lean 取代，未通过验证，故不收录。
-- 论文中的数值结论由独立的精确有理算术计算包与主元证书复算承担，不在本 Lean 仓库范围内。
+- 论文中的数值结论由独立的精确有理算术计算包与主元证书复算承担，计算层现随仓库存放在 `verify/`。
 
 ## 许可
 
@@ -46,3 +68,29 @@ Apache License 2.0，见 `LICENSE`。
 
 郑越（Yue Zheng），中国民航大学。ORCID: 0009-0001-6730-0935。
 
+## Citation and identifier
+
+- Paper page (aiXiv): <https://aixiv.online/abs/2701.00087>
+- PDF of the deposited version: <https://aixiv.online/pdf/2701.00087v1>
+- LaTeX source of the deposited version: <https://aixiv.online/src/2701.00087v1>
+- BibTeX: <https://aixiv.online/bibtex/2701.00087>
+- Deposited version: v1; content hash of the deposited LaTeX source: `sha256:4a32d02a6ea017d424f479f9a595d803d6a4fa16eb2b7a0f9726dd27e5e7fe8b`
+- Primary category: math.AG
+
+aiXiv 提供的 BibTeX 原文：
+
+```bibtex
+@misc{zheng2027aixiv270100087,
+  title         = {From a Single Quadratic Form to Pencils and Nets of Quadratic Forms: Inertia Stratification, Local Theory at Singularities, and the Three-Region Theorem},
+  author        = {Yue Zheng},
+  year          = {2027},
+  eprint        = {2701.00087},
+  archivePrefix = {aiXiv},
+  primaryClass  = {math.AG},
+  url           = {https://aixiv.online/abs/2701.00087},
+  note          = {aiXiv:2701.00087v1, sha256:4a32d02a6ea017d4…. Code: https://github.com/Across2005/inertia-stratification-lean}
+}
+```
+
+说明：aiXiv 记录目前不暴露 DOI 字段，标识即 aiXiv 号 `2701.00087`；版本哈希是所存 LaTeX 字节的不可变凭据，
+其覆盖范围为所存源码字节（`hash_covers: latex-source-bytes`），提交时刻为 2027-01-01T08:25:24Z。本仓库不编造 DOI。

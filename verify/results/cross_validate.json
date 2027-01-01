@@ -1,0 +1,12 @@
+{
+  "samples": 400,
+  "sturm_compared": 400,
+  "mismatches": 0,
+  "mismatch_detail": [],
+  "certificate_failures": 0,
+  "certificate_failure_detail": [],
+  "scipy_side_check_samples": 299,
+  "scipy_side_mismatches": 0,
+  "scipy_side_detail": [],
+  "seed": 20261203
+}

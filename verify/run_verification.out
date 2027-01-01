@@ -1,0 +1,93 @@
+
+=== Section 3 - arithmetic genus of a complete intersection of k quadrics
+PASS  genus sequence g_k = 1 + 2^(k-1)(k-2) for k = 1..12 agrees with the Hilbert-function path
+PASS  degrees are 2^k for k = 1..12
+PASS  the Hilbert function is linear in the tail for every k (read-off is unambiguous)
+      g_k = [0, 1, 5, 17, 49, 129, 321, 769, 1793, 4097, 9217, 20481]
+
+=== Section 2 - pivot certificates: Sturm cross-validation and independent replay
+PASS  Sturm comparison on 400 random symmetric matrices: 0 mismatches
+PASS  the read-only replay verifier agrees with every recorded inertia triple (0 certificate failures)
+PASS  eigenvalue-based side check on 299 matrices: 0 mismatches
+
+=== Section 4 - the crossing-jump formula (thirteen rational examples)
+PASS  thirteen crossing-jump examples are verified (paper: thirteen examples)
+PASS  corank 1, corank of the restriction 0: root multiplicity 1 = k + j
+PASS  corank 1, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 1
+PASS  corank 1, corank of the restriction 0: root multiplicity 1 = k + j
+PASS  corank 1, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = -1
+PASS  corank 1, corank of the restriction 1: root multiplicity 2 = k + j
+PASS  corank 1, corank of the restriction 1: the two sides differ by (dp, -dp, 0), dp = 0
+PASS  corank 2, corank of the restriction 0: root multiplicity 2 = k + j
+PASS  corank 2, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 2
+PASS  corank 2, corank of the restriction 0: root multiplicity 2 = k + j
+PASS  corank 2, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = -2
+PASS  corank 2, corank of the restriction 0: root multiplicity 2 = k + j
+PASS  corank 2, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 0
+PASS  corank 2, corank of the restriction 0: root multiplicity 2 = k + j
+PASS  corank 2, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 0
+PASS  corank 2, corank of the restriction 2: root multiplicity 4 = k + j
+PASS  corank 2, corank of the restriction 2: the two sides differ by (dp, -dp, 0), dp = 0
+PASS  corank 3, corank of the restriction 0: root multiplicity 3 = k + j
+PASS  corank 3, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 3
+PASS  corank 3, corank of the restriction 0: root multiplicity 3 = k + j
+PASS  corank 3, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = -3
+PASS  corank 3, corank of the restriction 0: root multiplicity 3 = k + j
+PASS  corank 3, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = 1
+PASS  corank 3, corank of the restriction 0: root multiplicity 3 = k + j
+PASS  corank 3, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = -1
+PASS  corank 3, corank of the restriction 1: root multiplicity 4 = k + j
+PASS  corank 3, corank of the restriction 1: the two sides differ by (dp, -dp, 0), dp = 2
+      verified examples: 13 of 15
+      excluded: k=2 j=1 - M2 奇异，限制束 (C|_{K2}, M2) 与定理同型；此处 det 恒为零
+      excluded: k=3 j=2 - k + j = 5 > n = 4，故 det(A*+tB) 恒为零
+
+=== Section 4 - tangent cones at corank-three singularities
+PASS  four classes of tangent cone are computed
+PASS  in every case the local leading form is det(A') * det(x C1 + y C2) of degree 3
+      三条互异实切线                      tangent cone x**3 + 4*x**2*y + x*y**2 - 6*y**3
+      一条实切线与一对共轭复切线                tangent cone x**3 - x**2*y + x*y**2 - y**3
+      二重实切线与一条单实切线                 tangent cone x**3 + 4*x**2*y + 5*x*y**2 + 2*y**3
+      三重实切线                        tangent cone x**3 + 3*x**2*y + 3*x*y**2 + y**3
+
+=== Section 4 - the (2,2) pencil example
+PASS  an admissible (2,2) pencil is found by the fixed-seed search
+PASS  the ambient discriminant has degree 12 (paper: degree 12)
+PASS  the ambient discriminant has 10 real roots (paper: 10 real roots)
+PASS  D_{1,0} = 4(s-t)^2 (s^2 - 6st + t^2), i.e. exactly one double root
+PASS  the four chart solutions represent one projective singularity, ((s:t),(u:v)) = ((1:1),(1:2)) (got [((1, 1), (1, 2))])
+PASS  the singularity is an ordinary node with local Hessian determinant ['16'] (paper: 16)
+
+=== Section 7 - the hyperbolic net W = span{I, D, R}
+PASS  the discriminant is a quartic, irreducible over Q and smooth
+PASS  every line through [I] meets the discriminant in four simple real points
+PASS  the Cayley octad consists of eight distinct points and has no real point
+PASS  the chord reading reproduces the computed inertia at every sample point
+      line D        inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+      line R        inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+      line D+R      inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+      line D-R      inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+      line 2D+R     inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+      line D+2R     inertia sequence [[0, 4, 0], [1, 3, 0], [2, 2, 0], [3, 1, 0], [4, 0, 0]]
+
+=== Section 8 - inertia filtration and spectral sequence
+PASS  the only nonzero E^2 entries are E^2_{0,0}, E^2_{0,1}, E^2_{0,2}, E^2_{0,3} (got ['p0_q0', 'p0_q1', 'p0_q2', 'p0_q3'])
+PASS  all differentials of the spectral sequence are trivial
+PASS  b_0 = b_1 = b_2 = b_3 = 1 and b_n = 0 for n > 3
+PASS  check 1: b_2(L+) = b_0(V_R) + 1 with b_0(V_R) = 0 (paper: 1)
+PASS  check 2: H_*(L+) = H_*(RP^3; Z/2)
+      Omega_0: chi=1 boundary=['c1'] betti={'b0': 1, 'b1': 0, 'b2': 0}
+      Omega_1: chi=1 boundary=['c2'] betti={'b0': 1, 'b1': 0, 'b2': 0}
+      Omega_2: chi=1 boundary=['c3'] betti={'b0': 1, 'b1': 0, 'b2': 0}
+      Omega_3: chi=1 boundary=['c4'] betti={'b0': 1, 'b1': 0, 'b2': 0}
+
+=== Section 5 - real type of the discriminant curve for five rational nets
+PASS  five rational nets are certified
+PASS  net hyperbolic       smooth=True components=2 pseudolines=0 isolated=0
+PASS  net seed-20261205    smooth=True components=2 pseudolines=0 isolated=0
+PASS  net seed-20261206    smooth=True components=2 pseudolines=0 isolated=0
+PASS  net seed-20261207    smooth=True components=2 pseudolines=0 isolated=0
+PASS  net seed-20261208    smooth=True components=2 pseudolines=0 isolated=0
+
+=== summary
+all checks passed

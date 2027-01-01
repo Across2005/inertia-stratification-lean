@@ -1,0 +1,3307 @@
+{
+  "theorem": "一般有理网的判别式曲线实型判定",
+  "nets": [
+    {
+      "name": "hyperbolic",
+      "smooth": true,
+      "groebner_basis_size": 3,
+      "real_points_at_infinity": 4,
+      "centers": [
+        {
+          "center": [
+            "1",
+            "0",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "0",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "5",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "7",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "11",
+            "3",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-4)",
+              "sample_u": "-5",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-4,-3)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3,-2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-2,-1)",
+              "sample_u": "-3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1,+inf)",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-4)",
+              "sample_u": "-5",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-4,-3)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3,-2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-2,-1)",
+              "sample_u": "-3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1,+inf)",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1)",
+              "sample_u": "-2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1,-1/4)",
+              "sample_u": "-5/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,+inf)",
+              "sample_u": "3/4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "2",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/6)",
+              "sample_u": "-11/6",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-5/6,-1/4)",
+              "sample_u": "-13/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,+inf)",
+              "sample_u": "3/4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "-1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "RP^1",
+              "sample_u": "0",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 0,
+          "min_intersections": 4,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-7/4)",
+              "sample_u": "-11/4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-7/4,-7/6)",
+              "sample_u": "-35/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-7/6,+inf)",
+              "sample_u": "-1/6",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        }
+      ],
+      "components_certified": true,
+      "components": 2,
+      "pseudolines": 0,
+      "closed_components": 2,
+      "isolated_points": 0,
+      "discriminant": "x0**4 + 10*x0**3*x1 + 10*x0**3*x2 + 35*x0**2*x1**2 + 70*x0**2*x1*x2 + 32*x0**2*x2**2 + 50*x0*x1**3 + 150*x0*x1**2*x2 + 135*x0*x1*x2**2 + 35*x0*x2**3 + 24*x1**4 + 96*x1**3*x2 + 126*x1**2*x2**2 + 60*x1*x2**3 + 7*x2**4"
+    },
+    {
+      "name": "seed-20261205",
+      "smooth": true,
+      "groebner_basis_size": 3,
+      "real_points_at_infinity": 2,
+      "centers": [
+        {
+          "center": [
+            "1",
+            "0",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1999/2960)",
+              "sample_u": "-4959/2960",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1999/2960,-161/240)",
+              "sample_u": "-5977/8880",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-161/240,11/30)",
+              "sample_u": "-73/480",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(11/30,9/20)",
+              "sample_u": "49/120",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(9/20,3/4)",
+              "sample_u": "3/5",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/4,3/2)",
+              "sample_u": "9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 5,
+          "min_intersections": 0,
+          "pseudolines": null,
+          "components": null,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-7/8)",
+              "sample_u": "-19/16",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-7/8,1/4)",
+              "sample_u": "-5/16",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(3/4,+inf)",
+              "sample_u": "7/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "0",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/2,-1/2)",
+              "sample_u": "-3/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1/2,+inf)",
+              "sample_u": "1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "5",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-5/12)",
+              "sample_u": "-23/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-5/12,3/4)",
+              "sample_u": "1/6",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,3/2)",
+              "sample_u": "9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "7",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/6)",
+              "sample_u": "-11/6",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/6,-7/12)",
+              "sample_u": "-17/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-7/12,351/1100)",
+              "sample_u": "-109/825",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(351/1100,49/150)",
+              "sample_u": "2131/6600",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(49/150,3/4)",
+              "sample_u": "323/600",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,3/2)",
+              "sample_u": "9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 3,
+          "clean": true
+        },
+        {
+          "center": [
+            "11",
+            "3",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/6)",
+              "sample_u": "-11/6",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/6,-7/12)",
+              "sample_u": "-17/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-7/12,1/6)",
+              "sample_u": "-5/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/6,5/12)",
+              "sample_u": "7/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(5/12,3/4)",
+              "sample_u": "7/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,3/2)",
+              "sample_u": "9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-3/4)",
+              "sample_u": "-9/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-3/4,1/2)",
+              "sample_u": "-1/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,5/2)",
+              "sample_u": "3/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/2,+inf)",
+              "sample_u": "7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-3/4)",
+              "sample_u": "-9/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-3/4,1/2)",
+              "sample_u": "-1/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,5/2)",
+              "sample_u": "3/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/2,+inf)",
+              "sample_u": "7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-5/2,-3/2)",
+              "sample_u": "-2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-1/2)",
+              "sample_u": "-1",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1/2,811/2610)",
+              "sample_u": "-247/2610",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(811/2610,449/1440)",
+              "sample_u": "25997/83520",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(449/1440,3/2)",
+              "sample_u": "2609/2880",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 3,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-7/2)",
+              "sample_u": "-9/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-7/2,-5/2)",
+              "sample_u": "-3",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-5/2,1/2)",
+              "sample_u": "-1",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,3/2)",
+              "sample_u": "1",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "2",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-5/12)",
+              "sample_u": "-23/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-5/12,-13/42)",
+              "sample_u": "-61/168",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-13/42,-15/56)",
+              "sample_u": "-97/336",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-15/56,3/4)",
+              "sample_u": "27/112",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,3/2)",
+              "sample_u": "9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 3,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/4)",
+              "sample_u": "-7/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/4,19/2)",
+              "sample_u": "35/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(19/2,+inf)",
+              "sample_u": "21/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "-1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-7/2)",
+              "sample_u": "-9/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-7/2,-1/2)",
+              "sample_u": "-2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,29/42)",
+              "sample_u": "2/21",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(29/42,41/56)",
+              "sample_u": "239/336",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(41/56,+inf)",
+              "sample_u": "97/56",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-11/2)",
+              "sample_u": "-13/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-11/2,-3/4)",
+              "sample_u": "-25/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/4,-5/12)",
+              "sample_u": "-7/12",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-5/12,-19/60)",
+              "sample_u": "-11/30",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-19/60,-41/140)",
+              "sample_u": "-32/105",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-41/140,11/2)",
+              "sample_u": "729/280",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(11/2,+inf)",
+              "sample_u": "13/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 3,
+          "clean": true
+        }
+      ],
+      "components_certified": true,
+      "components": 2,
+      "pseudolines": 0,
+      "closed_components": 2,
+      "isolated_points": 0,
+      "discriminant": "78*x0**4 + 55*x0**3*x1 - 33*x0**3*x2 - 166*x0**2*x1**2 - 49*x0**2*x1*x2 - 11*x0**2*x2**2 + 83*x0*x1**3 - 37*x0*x1**2*x2 - 64*x0*x1*x2**2 + 30*x0*x2**3 + 94*x1**4 + 131*x1**3*x2 + 77*x1**2*x2**2 - 20*x1*x2**3 - 12*x2**4",
+      "A0": [
+        [
+          -3,
+          2,
+          0,
+          1
+        ],
+        [
+          2,
+          -3,
+          -3,
+          2
+        ],
+        [
+          0,
+          -3,
+          3,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          0
+        ]
+      ],
+      "A1": [
+        [
+          1,
+          -2,
+          -3,
+          1
+        ],
+        [
+          -2,
+          3,
+          1,
+          2
+        ],
+        [
+          -3,
+          1,
+          2,
+          -3
+        ],
+        [
+          1,
+          2,
+          -3,
+          2
+        ]
+      ],
+      "A2": [
+        [
+          2,
+          -1,
+          -2,
+          1
+        ],
+        [
+          -1,
+          -3,
+          0,
+          0
+        ],
+        [
+          -2,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "seed-20261206",
+      "smooth": true,
+      "groebner_basis_size": 3,
+      "real_points_at_infinity": 0,
+      "centers": [
+        {
+          "center": [
+            "1",
+            "0",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/8)",
+              "sample_u": "-7/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/8,7/24)",
+              "sample_u": "5/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(7/24,3/2)",
+              "sample_u": "43/48",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,89/2)",
+              "sample_u": "23",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(89/2,+inf)",
+              "sample_u": "91/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 1,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-141/2)",
+              "sample_u": "-143/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-141/2,-3/2)",
+              "sample_u": "-36",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-3/4)",
+              "sample_u": "-9/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/4,-1/4)",
+              "sample_u": "-1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,+inf)",
+              "sample_u": "3/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "0",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-417/176)",
+              "sample_u": "-593/176",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-417/176,-155/66)",
+              "sample_u": "-2491/1056",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-155/66,-3/2)",
+              "sample_u": "-127/66",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-3/2,-1/2)",
+              "sample_u": "-1",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,+inf)",
+              "sample_u": "1/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 3,
+          "min_intersections": 0,
+          "pseudolines": null,
+          "components": null,
+          "clean": true
+        },
+        {
+          "center": [
+            "5",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/4)",
+              "sample_u": "-3/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,7/4)",
+              "sample_u": "5/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(7/4,147/2)",
+              "sample_u": "301/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(147/2,+inf)",
+              "sample_u": "149/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "7",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,11/30)",
+              "sample_u": "-19/30",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(11/30,9/20)",
+              "sample_u": "49/120",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(9/20,3/2)",
+              "sample_u": "39/40",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,131/2)",
+              "sample_u": "67/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(131/2,+inf)",
+              "sample_u": "133/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "11",
+            "3",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,11/30)",
+              "sample_u": "-19/30",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(11/30,9/20)",
+              "sample_u": "49/120",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(9/20,3/2)",
+              "sample_u": "39/40",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,129/2)",
+              "sample_u": "33",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(129/2,+inf)",
+              "sample_u": "131/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/2,-13/28)",
+              "sample_u": "-55/56",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-13/28,-29/70)",
+              "sample_u": "-123/280",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-29/70,-11/30)",
+              "sample_u": "-41/105",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-11/30,+inf)",
+              "sample_u": "19/30",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/2,-13/28)",
+              "sample_u": "-55/56",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-13/28,-29/70)",
+              "sample_u": "-123/280",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-29/70,-11/30)",
+              "sample_u": "-41/105",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-11/30,+inf)",
+              "sample_u": "19/30",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-13/2)",
+              "sample_u": "-15/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-13/2,-1/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,1/4)",
+              "sample_u": "-1/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,+inf)",
+              "sample_u": "7/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/4)",
+              "sample_u": "-3/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,5/4)",
+              "sample_u": "1",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/4,7/4)",
+              "sample_u": "3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(7/4,+inf)",
+              "sample_u": "11/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "2",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,11/30)",
+              "sample_u": "-19/30",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(11/30,9/20)",
+              "sample_u": "49/120",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(9/20,3/2)",
+              "sample_u": "39/40",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/2,5/2)",
+              "sample_u": "2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(5/2,+inf)",
+              "sample_u": "7/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/4)",
+              "sample_u": "-7/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/4,-11/60)",
+              "sample_u": "-7/15",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-11/60,-1/12)",
+              "sample_u": "-2/15",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1/12,1/2)",
+              "sample_u": "5/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,+inf)",
+              "sample_u": "3/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "-1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/2,-3/4)",
+              "sample_u": "-9/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/4,-1/4)",
+              "sample_u": "-1/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1/4,1/2)",
+              "sample_u": "1/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,+inf)",
+              "sample_u": "3/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-25/2)",
+              "sample_u": "-27/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-25/2,-3/2)",
+              "sample_u": "-7",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,5/4)",
+              "sample_u": "-1/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/4,7/4)",
+              "sample_u": "3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(7/4,+inf)",
+              "sample_u": "11/4",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        }
+      ],
+      "components_certified": true,
+      "components": 2,
+      "pseudolines": 0,
+      "closed_components": 2,
+      "isolated_points": 0,
+      "discriminant": "166*x0**4 + 440*x0**3*x1 + 167*x0**3*x2 + 219*x0**2*x1**2 - 53*x0**2*x1*x2 + 634*x0**2*x2**2 - 48*x0*x1**3 + 526*x0*x1**2*x2 - 709*x0*x1*x2**2 + 659*x0*x2**3 + 120*x1**4 - 310*x1**3*x2 + 520*x1**2*x2**2 - 399*x1*x2**3 + 194*x2**4",
+      "A0": [
+        [
+          1,
+          3,
+          -3,
+          3
+        ],
+        [
+          3,
+          -1,
+          2,
+          3
+        ],
+        [
+          -3,
+          2,
+          -1,
+          1
+        ],
+        [
+          3,
+          3,
+          1,
+          3
+        ]
+      ],
+      "A1": [
+        [
+          3,
+          -1,
+          0,
+          2
+        ],
+        [
+          -1,
+          -2,
+          -3,
+          0
+        ],
+        [
+          0,
+          -3,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          3,
+          -1
+        ]
+      ],
+      "A2": [
+        [
+          -3,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          -1,
+          3,
+          2
+        ],
+        [
+          0,
+          3,
+          2,
+          -2
+        ],
+        [
+          2,
+          2,
+          -2,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "seed-20261207",
+      "smooth": true,
+      "groebner_basis_size": 3,
+      "real_points_at_infinity": 2,
+      "centers": [
+        {
+          "center": [
+            "1",
+            "0",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,5/4)",
+              "sample_u": "1/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(5/4,7/4)",
+              "sample_u": "3/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(7/4,+inf)",
+              "sample_u": "11/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/4)",
+              "sample_u": "-3/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/4,+inf)",
+              "sample_u": "7/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 1,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "0",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,-1/2)",
+              "sample_u": "-1",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-1/2,71/84)",
+              "sample_u": "29/168",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(71/84,13/14)",
+              "sample_u": "149/168",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(13/14,+inf)",
+              "sample_u": "27/14",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "5",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/12)",
+              "sample_u": "-11/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/12,11/60)",
+              "sample_u": "2/15",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/60,71/40)",
+              "sample_u": "47/48",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(71/40,19/10)",
+              "sample_u": "147/80",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(19/10,+inf)",
+              "sample_u": "29/10",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "7",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/28)",
+              "sample_u": "-27/28",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/28,27/364)",
+              "sample_u": "5/91",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(27/364,19/12)",
+              "sample_u": "905/1092",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(19/12,11/6)",
+              "sample_u": "41/24",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/6,+inf)",
+              "sample_u": "17/6",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "11",
+            "3",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/32)",
+              "sample_u": "-31/32",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/32,31/480)",
+              "sample_u": "23/480",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(31/480,19/12)",
+              "sample_u": "791/960",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(19/12,11/6)",
+              "sample_u": "41/24",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/6,+inf)",
+              "sample_u": "17/6",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-41/56)",
+              "sample_u": "-97/56",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-41/56,-29/42)",
+              "sample_u": "-239/336",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-29/42,1/6)",
+              "sample_u": "-11/42",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/6,5/12)",
+              "sample_u": "7/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,+inf)",
+              "sample_u": "17/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-41/56)",
+              "sample_u": "-97/56",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-41/56,-29/42)",
+              "sample_u": "-239/336",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-29/42,1/6)",
+              "sample_u": "-11/42",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/6,5/12)",
+              "sample_u": "7/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,+inf)",
+              "sample_u": "17/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,11/10)",
+              "sample_u": "1/10",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(11/10,49/40)",
+              "sample_u": "93/80",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(49/40,+inf)",
+              "sample_u": "89/40",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/12)",
+              "sample_u": "-17/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/12,-1/6)",
+              "sample_u": "-7/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-1/6,1/6)",
+              "sample_u": "0",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/6,5/12)",
+              "sample_u": "7/24",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(5/12,7/6)",
+              "sample_u": "19/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(7/6,17/12)",
+              "sample_u": "31/24",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(17/12,+inf)",
+              "sample_u": "29/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 3,
+          "clean": true
+        },
+        {
+          "center": [
+            "2",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/12)",
+              "sample_u": "-11/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/12,11/60)",
+              "sample_u": "2/15",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/60,5/4)",
+              "sample_u": "43/60",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(5/4,7/4)",
+              "sample_u": "3/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(7/4,+inf)",
+              "sample_u": "11/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1/4)",
+              "sample_u": "-5/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,3/2)",
+              "sample_u": "5/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "-1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1/2)",
+              "sample_u": "-3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,1/4)",
+              "sample_u": "-1/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(1/4,+inf)",
+              "sample_u": "5/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,1/18)",
+              "sample_u": "-17/18",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/18,17/144)",
+              "sample_u": "25/288",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(17/144,+inf)",
+              "sample_u": "161/144",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 2,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        }
+      ],
+      "components_certified": true,
+      "components": 2,
+      "pseudolines": 0,
+      "closed_components": 2,
+      "isolated_points": 0,
+      "discriminant": "-198*x0**4 + 110*x0**3*x1 - 352*x0**3*x2 + 78*x0**2*x1**2 + 328*x0**2*x1*x2 - 146*x0**2*x2**2 - 34*x0*x1**3 + 25*x0*x1**2*x2 + 253*x0*x1*x2**2 + 146*x0*x2**3 + 16*x1**4 - 71*x1**3*x2 + 317*x1**2*x2**2 - 368*x1*x2**3 + 36*x2**4",
+      "A0": [
+        [
+          -2,
+          3,
+          -3,
+          2
+        ],
+        [
+          3,
+          -2,
+          -2,
+          2
+        ],
+        [
+          -3,
+          -2,
+          -1,
+          -1
+        ],
+        [
+          2,
+          2,
+          -1,
+          -1
+        ]
+      ],
+      "A1": [
+        [
+          -3,
+          -3,
+          -3,
+          1
+        ],
+        [
+          -3,
+          1,
+          3,
+          -1
+        ],
+        [
+          -3,
+          3,
+          2,
+          -2
+        ],
+        [
+          1,
+          -1,
+          -2,
+          1
+        ]
+      ],
+      "A2": [
+        [
+          1,
+          2,
+          -2,
+          -3
+        ],
+        [
+          2,
+          2,
+          -2,
+          0
+        ],
+        [
+          -2,
+          -2,
+          0,
+          -2
+        ],
+        [
+          -3,
+          0,
+          -2,
+          -2
+        ]
+      ]
+    },
+    {
+      "name": "seed-20261208",
+      "smooth": true,
+      "groebner_basis_size": 3,
+      "real_points_at_infinity": 2,
+      "centers": [
+        {
+          "center": [
+            "1",
+            "0",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/4)",
+              "sample_u": "-7/4",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/4,11/30)",
+              "sample_u": "-23/120",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(11/30,9/20)",
+              "sample_u": "49/120",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(9/20,23/2)",
+              "sample_u": "239/40",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(23/2,+inf)",
+              "sample_u": "25/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-89/72)",
+              "sample_u": "-161/72",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-89/72,-109/90)",
+              "sample_u": "-881/720",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-109/90,-41/56)",
+              "sample_u": "-4897/5040",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-41/56,-29/42)",
+              "sample_u": "-239/336",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-29/42,-1/4)",
+              "sample_u": "-79/168",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,11/2)",
+              "sample_u": "21/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/2,+inf)",
+              "sample_u": "13/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "0",
+            "0",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/2,-1/2)",
+              "sample_u": "-1",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,1/4)",
+              "sample_u": "-1/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(1/4,3/2)",
+              "sample_u": "7/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/2,+inf)",
+              "sample_u": "5/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 0
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "5",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1/2)",
+              "sample_u": "-3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,5/12)",
+              "sample_u": "-1/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,3/4)",
+              "sample_u": "7/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,19/2)",
+              "sample_u": "41/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(19/2,+inf)",
+              "sample_u": "21/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "7",
+            "2",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-1/2)",
+              "sample_u": "-3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/2,5/12)",
+              "sample_u": "-1/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,3/4)",
+              "sample_u": "7/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,21/2)",
+              "sample_u": "45/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(21/2,+inf)",
+              "sample_u": "23/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "11",
+            "3",
+            "0"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/12)",
+              "sample_u": "-17/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/12,1/4)",
+              "sample_u": "-1/12",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,21/2)",
+              "sample_u": "45/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(21/2,+inf)",
+              "sample_u": "23/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/2,-3/4)",
+              "sample_u": "-13/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/4,-1/4)",
+              "sample_u": "-1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,1/2)",
+              "sample_u": "1/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(1/2,+inf)",
+              "sample_u": "3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "0",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/2,-3/4)",
+              "sample_u": "-13/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-3/4,-1/4)",
+              "sample_u": "-1/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,1/2)",
+              "sample_u": "1/8",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(1/2,+inf)",
+              "sample_u": "3/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "0",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-11/2)",
+              "sample_u": "-13/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-11/2,-5/2)",
+              "sample_u": "-4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-5/2,-3/2)",
+              "sample_u": "-2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/2,1/2)",
+              "sample_u": "-1/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(1/2,19/12)",
+              "sample_u": "25/24",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(19/12,11/6)",
+              "sample_u": "41/24",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(11/6,19/2)",
+              "sample_u": "17/3",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(19/2,25/2)",
+              "sample_u": "11",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(25/2,+inf)",
+              "sample_u": "27/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 8,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 4,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-3/2)",
+              "sample_u": "-5/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-3/2,1/6)",
+              "sample_u": "-2/3",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/6,5/12)",
+              "sample_u": "7/24",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,3/4)",
+              "sample_u": "7/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,+inf)",
+              "sample_u": "7/4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "2",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-11/2)",
+              "sample_u": "-13/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-11/2,-1/4)",
+              "sample_u": "-23/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-1/4,5/12)",
+              "sample_u": "1/12",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/12,3/4)",
+              "sample_u": "7/12",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(3/4,+inf)",
+              "sample_u": "7/4",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "1",
+            "-1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-9/2)",
+              "sample_u": "-11/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-9/2,-3/4)",
+              "sample_u": "-21/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-3/4,-1/4)",
+              "sample_u": "-1/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(-1/4,1/2)",
+              "sample_u": "1/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,+inf)",
+              "sample_u": "3/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 4
+            }
+          ],
+          "changes": 4,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 2,
+          "clean": true
+        },
+        {
+          "center": [
+            "-1",
+            "1",
+            "1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-17/2)",
+              "sample_u": "-19/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-17/2,-9/2)",
+              "sample_u": "-13/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-9/2,1/2)",
+              "sample_u": "-2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/2,5/2)",
+              "sample_u": "3/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(5/2,29/2)",
+              "sample_u": "17/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(29/2,37/2)",
+              "sample_u": "33/2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(37/2,+inf)",
+              "sample_u": "39/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 6,
+          "min_intersections": 2,
+          "pseudolines": 0,
+          "components": null,
+          "clean": false
+        },
+        {
+          "center": [
+            "1",
+            "1",
+            "-1"
+          ],
+          "profile": [
+            {
+              "interval": "(-inf,-5/2)",
+              "sample_u": "-7/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(-5/2,-3/2)",
+              "sample_u": "-2",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(-3/2,1/4)",
+              "sample_u": "-5/8",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(1/4,3/4)",
+              "sample_u": "1/2",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(3/4,5/4)",
+              "sample_u": "1",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(5/4,5/2)",
+              "sample_u": "15/8",
+              "real_intersections": 0
+            },
+            {
+              "interval": "(5/2,7/2)",
+              "sample_u": "3",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(7/2,13/2)",
+              "sample_u": "5",
+              "real_intersections": 4
+            },
+            {
+              "interval": "(13/2,+inf)",
+              "sample_u": "15/2",
+              "real_intersections": 2
+            },
+            {
+              "interval": "(u=inf)",
+              "sample_u": "inf",
+              "real_intersections": 2
+            }
+          ],
+          "changes": 8,
+          "min_intersections": 0,
+          "pseudolines": 0,
+          "components": 4,
+          "clean": true
+        }
+      ],
+      "components_certified": true,
+      "components": 2,
+      "pseudolines": 0,
+      "closed_components": 2,
+      "isolated_points": 0,
+      "discriminant": "283*x0**4 - 134*x0**3*x1 + 596*x0**3*x2 - 98*x0**2*x1**2 - 358*x0**2*x1*x2 + 497*x0**2*x2**2 + 66*x0*x1**3 - 18*x0*x1**2*x2 - 291*x0*x1*x2**2 + 186*x0*x2**3 - 9*x1**4 + 24*x1**3*x2 + 24*x1**2*x2**2 - 69*x1*x2**3 + 27*x2**4",
+      "A0": [
+        [
+          1,
+          -2,
+          2,
+          -3
+        ],
+        [
+          -2,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          2,
+          -1,
+          -3
+        ]
+      ],
+      "A1": [
+        [
+          1,
+          0,
+          -2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          -2,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "A2": [
+        [
+          1,
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          -1,
+          -3
+        ],
+        [
+          0,
+          0,
+          -3,
+          -3
+        ]
+      ]
+    }
+  ]
+}

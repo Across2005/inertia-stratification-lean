@@ -1,0 +1,227 @@
+{
+  "setting": "N = 3（四阶对称矩阵），r = 2（网），参数球面 S^2",
+  "regions": [
+    {
+      "name": "D+",
+      "kind": "disk",
+      "chi": 1,
+      "ind": 0,
+      "boundary": [
+        "c1"
+      ]
+    },
+    {
+      "name": "A+",
+      "kind": "annulus",
+      "chi": 0,
+      "ind": 1,
+      "boundary": [
+        "c1",
+        "c2"
+      ]
+    },
+    {
+      "name": "M~",
+      "kind": "annulus",
+      "chi": 0,
+      "ind": 2,
+      "boundary": [
+        "c2",
+        "c3"
+      ]
+    },
+    {
+      "name": "A-",
+      "kind": "annulus",
+      "chi": 0,
+      "ind": 3,
+      "boundary": [
+        "c3",
+        "c4"
+      ]
+    },
+    {
+      "name": "D-",
+      "kind": "disk",
+      "chi": 1,
+      "ind": 4,
+      "boundary": [
+        "c4"
+      ]
+    }
+  ],
+  "circle_ind": {
+    "c1": 0,
+    "c2": 1,
+    "c3": 2,
+    "c4": 3
+  },
+  "omega": {
+    "-1": {
+      "regions": [],
+      "circles": [],
+      "boundary": [],
+      "chi": 0,
+      "k": 0,
+      "betti": {
+        "b0": 0,
+        "b1": 0,
+        "b2": 0
+      }
+    },
+    "0": {
+      "regions": [
+        "D+"
+      ],
+      "circles": [
+        "c1"
+      ],
+      "boundary": [
+        "c1"
+      ],
+      "chi": 1,
+      "k": 1,
+      "betti": {
+        "b0": 1,
+        "b1": 0,
+        "b2": 0
+      }
+    },
+    "1": {
+      "regions": [
+        "D+",
+        "A+"
+      ],
+      "circles": [
+        "c1",
+        "c2"
+      ],
+      "boundary": [
+        "c2"
+      ],
+      "chi": 1,
+      "k": 1,
+      "betti": {
+        "b0": 1,
+        "b1": 0,
+        "b2": 0
+      }
+    },
+    "2": {
+      "regions": [
+        "D+",
+        "A+",
+        "M~"
+      ],
+      "circles": [
+        "c1",
+        "c2",
+        "c3"
+      ],
+      "boundary": [
+        "c3"
+      ],
+      "chi": 1,
+      "k": 1,
+      "betti": {
+        "b0": 1,
+        "b1": 0,
+        "b2": 0
+      }
+    },
+    "3": {
+      "regions": [
+        "D+",
+        "A+",
+        "M~",
+        "A-"
+      ],
+      "circles": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "boundary": [
+        "c4"
+      ],
+      "chi": 1,
+      "k": 1,
+      "betti": {
+        "b0": 1,
+        "b1": 0,
+        "b2": 0
+      }
+    },
+    "4": {
+      "regions": [
+        "D+",
+        "A+",
+        "M~",
+        "A-",
+        "D-"
+      ],
+      "circles": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "boundary": [],
+      "chi": 2,
+      "k": 0,
+      "betti": {
+        "b0": 1,
+        "b1": 0,
+        "b2": 1
+      }
+    }
+  },
+  "E2_page": {
+    "p0_q0": 1,
+    "p0_q1": 1,
+    "p0_q2": 1,
+    "p0_q3": 1
+  },
+  "differentials_vanish": true,
+  "betti_Lplus": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+  },
+  "octad": {
+    "total_points": 8,
+    "real_points": 0
+  },
+  "check_b2_vs_b0VR": {
+    "b2_Lplus": 1,
+    "b0_VR": 0,
+    "b0_VR_plus_1": 1,
+    "match": true
+  },
+  "check_betti_vs_RP3": {
+    "betti_Lplus": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0
+    },
+    "betti_RP3": {
+      "0": 1,
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0
+    },
+    "match": true
+  }
+}
