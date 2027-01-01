@@ -1,0 +1,1632 @@
+{
+  "object": "W = span{A0,A1,A2} ⊂ Sym_4(R)，Δ_W = {det A(x,y) = 0}",
+  "nets": [
+    {
+      "seed": 20261205,
+      "attempt": 4,
+      "A0": [
+        [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        [
+          -1,
+          -3,
+          -3,
+          2
+        ],
+        [
+          -1,
+          -3,
+          3,
+          1
+        ],
+        [
+          -1,
+          2,
+          1,
+          -3
+        ]
+      ],
+      "A1": [
+        [
+          3,
+          3,
+          -2,
+          1
+        ],
+        [
+          3,
+          1,
+          1,
+          -2
+        ],
+        [
+          -2,
+          1,
+          2,
+          -2
+        ],
+        [
+          1,
+          -2,
+          -2,
+          0
+        ]
+      ],
+      "A2": [
+        [
+          0,
+          -1,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          -2,
+          -2
+        ],
+        [
+          2,
+          -2,
+          0,
+          2
+        ],
+        [
+          3,
+          -2,
+          2,
+          2
+        ]
+      ],
+      "discriminant_quartic": "75*x**4 - 408*x**3*y - 126*x**3 + 19*x**2*y**2 + 156*x**2*y + 200*x**2 + 8*x*y**3 + 73*x*y**2 + 362*x*y - 151*x + 16*y**4 - 40*y**3 + 114*y**2 - 148*y + 28",
+      "discriminant_degree": 4,
+      "paths": [
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            1,
+            1
+          ],
+          "path_polynomial": "-290*s**4 + 63*s**3 + 676*s**2 - 299*s + 28",
+          "path_factorization": "-290*s**4 + 63*s**3 + 676*s**2 - 299*s + 28",
+          "real_roots": [
+            {
+              "a": "-2",
+              "b": "-1",
+              "mult": 1
+            },
+            {
+              "a": "0",
+              "b": "1/4",
+              "mult": 1
+            },
+            {
+              "a": "1/4",
+              "b": "1/3",
+              "mult": 1
+            },
+            {
+              "a": "1",
+              "b": "2",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -2)",
+              "samples": [
+                "-3",
+                "-4",
+                "-5"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-1, 0)",
+              "samples": [
+                "-3/4",
+                "-1/2",
+                "-1/4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(227/1680, 377/1197)",
+              "samples": [
+                "68977/383040",
+                "6157/27360",
+                "11491/42560"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1/3, 1)",
+              "samples": [
+                "1/2",
+                "2/3",
+                "5/6"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(2, +inf)",
+              "samples": [
+                "3",
+                "4",
+                "5"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -2)",
+                "(-1, 0)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-1, 0)",
+                "(227/1680, 377/1197)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(227/1680, 377/1197)",
+                "(1/3, 1)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(1/3, 1)",
+                "(2, +inf)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        },
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            2,
+            3
+          ],
+          "path_polynomial": "-6180*s**4 + 1098*s**3 + 3998*s**2 - 746*s + 28",
+          "path_factorization": "-2*(3090*s**4 - 549*s**3 - 1999*s**2 + 373*s - 14)",
+          "real_roots": [
+            {
+              "a": "-1",
+              "b": "0",
+              "mult": 1
+            },
+            {
+              "a": "0",
+              "b": "1/8",
+              "mult": 1
+            },
+            {
+              "a": "1/8",
+              "b": "1/7",
+              "mult": 1
+            },
+            {
+              "a": "1/2",
+              "b": "1",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -1)",
+              "samples": [
+                "-2",
+                "-3",
+                "-4"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-753/928, 35/668)",
+              "samples": [
+                "-369133/619904",
+                "-117631/309952",
+                "-101391/619904"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(152/2901, 130/981)",
+              "samples": [
+                "137411/1897254",
+                "87707/948627",
+                "23713/210806"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1/7, 1/2)",
+              "samples": [
+                "13/56",
+                "9/28",
+                "23/56"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1, +inf)",
+              "samples": [
+                "2",
+                "3",
+                "4"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -1)",
+                "(-753/928, 35/668)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-753/928, 35/668)",
+                "(152/2901, 130/981)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(152/2901, 130/981)",
+                "(1/7, 1/2)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(1/7, 1/2)",
+                "(1, +inf)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": 20261206,
+      "attempt": 1,
+      "A0": [
+        [
+          0,
+          2,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          2,
+          2
+        ],
+        [
+          3,
+          2,
+          -1,
+          0
+        ],
+        [
+          1,
+          2,
+          0,
+          -2
+        ]
+      ],
+      "A1": [
+        [
+          -2,
+          3,
+          -2,
+          -3
+        ],
+        [
+          3,
+          2,
+          -1,
+          -2
+        ],
+        [
+          -2,
+          -1,
+          0,
+          2
+        ],
+        [
+          -3,
+          -2,
+          2,
+          2
+        ]
+      ],
+      "A2": [
+        [
+          -1,
+          1,
+          -3,
+          0
+        ],
+        [
+          1,
+          -3,
+          2,
+          2
+        ],
+        [
+          -3,
+          2,
+          -2,
+          -2
+        ],
+        [
+          0,
+          2,
+          -2,
+          1
+        ]
+      ],
+      "discriminant_quartic": "13*x**4 - 4*x**3*y + 174*x**3 - 9*x**2*y**2 - 12*x**2*y + 126*x**2 + 6*x*y**3 - 250*x*y**2 + 322*x*y - 158*x + 27*y**4 - 135*y**3 + 340*y**2 - 240*y + 9",
+      "discriminant_degree": 4,
+      "paths": [
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            1,
+            0
+          ],
+          "path_polynomial": "13*s**4 + 174*s**3 + 126*s**2 - 158*s + 9",
+          "path_factorization": "13*s**4 + 174*s**3 + 126*s**2 - 158*s + 9",
+          "real_roots": [
+            {
+              "a": "-13",
+              "b": "-12",
+              "mult": 1
+            },
+            {
+              "a": "-2",
+              "b": "-1",
+              "mult": 1
+            },
+            {
+              "a": "0",
+              "b": "1/2",
+              "mult": 1
+            },
+            {
+              "a": "1/2",
+              "b": "1",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -13)",
+              "samples": [
+                "-14",
+                "-15",
+                "-16"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-12, -2)",
+              "samples": [
+                "-19/2",
+                "-7",
+                "-9/2"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-1, 0)",
+              "samples": [
+                "-3/4",
+                "-1/2",
+                "-1/4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(149/2480, 1232/2033)",
+              "samples": [
+                "3964111/20167360",
+                "3358277/10083680",
+                "9468997/20167360"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1, +inf)",
+              "samples": [
+                "2",
+                "3",
+                "4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -13)",
+                "(-12, -2)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-12, -2)",
+                "(-1, 0)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-1, 0)",
+                "(149/2480, 1232/2033)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(149/2480, 1232/2033)",
+                "(1, +inf)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        },
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            2,
+            3
+          ],
+          "path_polynomial": "2299*s**4 - 6897*s**3 + 5496*s**2 - 1036*s + 9",
+          "path_factorization": "2299*s**4 - 6897*s**3 + 5496*s**2 - 1036*s + 9",
+          "real_roots": [
+            {
+              "a": "0",
+              "b": "1/4",
+              "mult": 1
+            },
+            {
+              "a": "1/4",
+              "b": "1/3",
+              "mult": 1
+            },
+            {
+              "a": "1/2",
+              "b": "1",
+              "mult": 1
+            },
+            {
+              "a": "1",
+              "b": "2",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, 0)",
+              "samples": [
+                "-1",
+                "-2",
+                "-3"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(5/548, 260/1003)",
+              "samples": [
+                "157525/2198576",
+                "147495/1099288",
+                "432455/2198576"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1/3, 1/2)",
+              "samples": [
+                "3/8",
+                "5/12",
+                "11/24"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1360/1499, 2140/1173)",
+              "samples": [
+                "1998425/1758327",
+                "2401570/1758327",
+                "934905/586109"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(2, +inf)",
+              "samples": [
+                "3",
+                "4",
+                "5"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, 0)",
+                "(5/548, 260/1003)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(5/548, 260/1003)",
+                "(1/3, 1/2)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(1/3, 1/2)",
+                "(1360/1499, 2140/1173)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(1360/1499, 2140/1173)",
+                "(2, +inf)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": 20261207,
+      "attempt": 1,
+      "A0": [
+        [
+          -2,
+          -2,
+          0,
+          3
+        ],
+        [
+          -2,
+          1,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          0
+        ],
+        [
+          3,
+          1,
+          0,
+          2
+        ]
+      ],
+      "A1": [
+        [
+          0,
+          -1,
+          0,
+          -2
+        ],
+        [
+          -1,
+          3,
+          2,
+          3
+        ],
+        [
+          0,
+          2,
+          2,
+          -1
+        ],
+        [
+          -2,
+          3,
+          -1,
+          1
+        ]
+      ],
+      "A2": [
+        [
+          -1,
+          2,
+          -1,
+          2
+        ],
+        [
+          2,
+          -3,
+          2,
+          3
+        ],
+        [
+          -1,
+          2,
+          2,
+          -3
+        ],
+        [
+          2,
+          3,
+          -3,
+          3
+        ]
+      ],
+      "discriminant_quartic": "23*x**4 + 39*x**3*y + 131*x**3 - 32*x**2*y**2 + 326*x**2*y + 24*x**2 + 175*x*y**3 + 609*x*y**2 + 119*x*y - 203*x + 151*y**4 + 606*y**3 + 810*y**2 + 114*y - 41",
+      "discriminant_degree": 4,
+      "paths": [
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            1,
+            0
+          ],
+          "path_polynomial": "23*s**4 + 131*s**3 + 24*s**2 - 203*s - 41",
+          "path_factorization": "23*s**4 + 131*s**3 + 24*s**2 - 203*s - 41",
+          "real_roots": [
+            {
+              "a": "-6",
+              "b": "-5",
+              "mult": 1
+            },
+            {
+              "a": "-2",
+              "b": "-1",
+              "mult": 1
+            },
+            {
+              "a": "-1",
+              "b": "0",
+              "mult": 1
+            },
+            {
+              "a": "1",
+              "b": "2",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -6)",
+              "samples": [
+                "-7",
+                "-8",
+                "-9"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-5, -2)",
+              "samples": [
+                "-17/4",
+                "-7/2",
+                "-11/4"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-1625/1104, -425/2101)",
+              "samples": [
+                "-3570525/3092672",
+                "-3883325/4639008",
+                "-4821725/9278016"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(0, 1)",
+              "samples": [
+                "1/4",
+                "1/2",
+                "3/4"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(2, +inf)",
+              "samples": [
+                "3",
+                "4",
+                "5"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -6)",
+                "(-5, -2)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-5, -2)",
+                "(-1625/1104, -425/2101)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-1625/1104, -425/2101)",
+                "(0, 1)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(0, 1)",
+                "(2, +inf)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        },
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            1,
+            1
+          ],
+          "path_polynomial": "356*s**4 + 1672*s**3 + 953*s**2 - 89*s - 41",
+          "path_factorization": "356*s**4 + 1672*s**3 + 953*s**2 - 89*s - 41",
+          "real_roots": [
+            {
+              "a": "-5",
+              "b": "-4",
+              "mult": 1
+            },
+            {
+              "a": "-1",
+              "b": "-1/2",
+              "mult": 1
+            },
+            {
+              "a": "-1/2",
+              "b": "0",
+              "mult": 1
+            },
+            {
+              "a": "0",
+              "b": "1",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -5)",
+              "samples": [
+                "-6",
+                "-7",
+                "-8"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-4, -1)",
+              "samples": [
+                "-13/4",
+                "-5/2",
+                "-7/4"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-1382/1973, -46/239)",
+              "samples": [
+                "-270413/471547",
+                "-210528/471547",
+                "-150643/471547"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-833/4328, 191/898)",
+              "samples": [
+                "-708727/7773088",
+                "39307/3886544",
+                "865955/7773088"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(1, +inf)",
+              "samples": [
+                "2",
+                "3",
+                "4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -5)",
+                "(-4, -1)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-4, -1)",
+                "(-1382/1973, -46/239)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-1382/1973, -46/239)",
+                "(-833/4328, 191/898)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-833/4328, 191/898)",
+                "(1, +inf)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        }
+      ]
+    },
+    {
+      "seed": 20261208,
+      "attempt": 0,
+      "A0": [
+        [
+          1,
+          -2,
+          2,
+          -3
+        ],
+        [
+          -2,
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          -1,
+          -1
+        ],
+        [
+          -3,
+          2,
+          -1,
+          -3
+        ]
+      ],
+      "A1": [
+        [
+          1,
+          0,
+          -2,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          -2,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          1,
+          2,
+          2
+        ]
+      ],
+      "A2": [
+        [
+          1,
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          -1,
+          -3
+        ],
+        [
+          0,
+          0,
+          -3,
+          -3
+        ]
+      ],
+      "discriminant_quartic": "-9*x**4 + 24*x**3*y + 66*x**3 + 24*x**2*y**2 - 18*x**2*y - 98*x**2 - 69*x*y**3 - 291*x*y**2 - 358*x*y - 134*x + 27*y**4 + 186*y**3 + 497*y**2 + 596*y + 283",
+      "discriminant_degree": 4,
+      "paths": [
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            1,
+            1
+          ],
+          "path_polynomial": "-3*s**4 - 57*s**3 + 41*s**2 + 462*s + 283",
+          "path_factorization": "-3*s**4 - 57*s**3 + 41*s**2 + 462*s + 283",
+          "real_roots": [
+            {
+              "a": "-20",
+              "b": "-19",
+              "mult": 1
+            },
+            {
+              "a": "-3",
+              "b": "-2",
+              "mult": 1
+            },
+            {
+              "a": "-1",
+              "b": "0",
+              "mult": 1
+            },
+            {
+              "a": "3",
+              "b": "4",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -20)",
+              "samples": [
+                "-21",
+                "-22",
+                "-23"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-19, -3)",
+              "samples": [
+                "-15",
+                "-11",
+                "-7"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-2, -1)",
+              "samples": [
+                "-7/4",
+                "-3/2",
+                "-5/4"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(0, 3)",
+              "samples": [
+                "3/4",
+                "3/2",
+                "9/4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(4, +inf)",
+              "samples": [
+                "5",
+                "6",
+                "7"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -20)",
+                "(-19, -3)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-19, -3)",
+                "(-2, -1)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-2, -1)",
+                "(0, 3)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(0, 3)",
+                "(4, +inf)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        },
+        {
+          "base": [
+            0,
+            0
+          ],
+          "direction": [
+            2,
+            3
+          ],
+          "path_polynomial": "-243*s**4 + 96*s**3 + 1933*s**2 + 1520*s + 283",
+          "path_factorization": "-243*s**4 + 96*s**3 + 1933*s**2 + 1520*s + 283",
+          "real_roots": [
+            {
+              "a": "-3",
+              "b": "-2",
+              "mult": 1
+            },
+            {
+              "a": "-1",
+              "b": "-1/2",
+              "mult": 1
+            },
+            {
+              "a": "-1/2",
+              "b": "0",
+              "mult": 1
+            },
+            {
+              "a": "3",
+              "b": "4",
+              "mult": 1
+            }
+          ],
+          "real_root_count": 4,
+          "intervals": [
+            {
+              "interval": "(-inf, -3)",
+              "samples": [
+                "-4",
+                "-5",
+                "-6"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-2, -1)",
+              "samples": [
+                "-7/4",
+                "-3/2",
+                "-5/4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(-1163/2051, -156/535)",
+              "samples": [
+                "-2186571/4389140",
+                "-942161/2194570",
+                "-1582073/4389140"
+              ],
+              "inertia": [
+                1,
+                3,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(0, 3)",
+              "samples": [
+                "3/4",
+                "3/2",
+                "9/4"
+              ],
+              "inertia": [
+                2,
+                2,
+                0
+              ],
+              "certificate_ok": true
+            },
+            {
+              "interval": "(4, +inf)",
+              "samples": [
+                "5",
+                "6",
+                "7"
+              ],
+              "inertia": [
+                3,
+                1,
+                0
+              ],
+              "certificate_ok": true
+            }
+          ],
+          "jumps": [
+            {
+              "between": [
+                "(-inf, -3)",
+                "(-2, -1)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-2, -1)",
+                "(-1163/2051, -156/535)"
+              ],
+              "delta": [
+                -1,
+                1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(-1163/2051, -156/535)",
+                "(0, 3)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            },
+            {
+              "between": [
+                "(0, 3)",
+                "(4, +inf)"
+              ],
+              "delta": [
+                1,
+                -1,
+                0
+              ]
+            }
+          ],
+          "rational_roots_checked": [],
+          "assertions": {
+            "inertia_constant_on_each_interval": true,
+            "jump_is_single_eigenvalue_crossing": true,
+            "certificates_replayed": true
+          }
+        }
+      ]
+    }
+  ],
+  "theorem": {
+    "i": "惯性三元组在 W(R)\\Δ_W 的每个连通分支上为常值",
+    "ii": "横截穿过 Δ_W 的光滑点时 Δr = 0 且 |Δp| + |Δm| = 2",
+    "iii": "Δ_W 是 RP^2 中的实四次曲线，分层组合由 Δ_W(R) 的拓扑给出"
+  },
+  "verification_scope": {
+    "i_verified_on_lines": true,
+    "ii_verified_on_lines": true,
+    "iii_topology_certified": false,
+    "note": "(iii) 的实四次曲线分支与卵形结构未做认证，稿中按待证处理"
+  }
+}

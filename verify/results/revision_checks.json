@@ -1,0 +1,324 @@
+{
+  "sector_jump": {
+    "j": 1,
+    "in_Chat": [
+      2,
+      0,
+      0
+    ],
+    "retired_abs_dp": 2,
+    "sector_dp": 1,
+    "in_plus": [
+      3,
+      0,
+      0
+    ],
+    "in_minus": [
+      2,
+      1,
+      0
+    ],
+    "D_on_K2_det": "1"
+  },
+  "singular_m2": {
+    "det": "-t**3",
+    "k": 1,
+    "j": 1,
+    "multiplicity": 3,
+    "d": 1,
+    "m0_plus_d": 4,
+    "two_k": 2,
+    "in_plus": [
+      3,
+      1,
+      0
+    ],
+    "in_minus": [
+      2,
+      2,
+      0
+    ]
+  },
+  "row_2_1": [
+    {
+      "label": "reviewer_matrix",
+      "det": "-t**3",
+      "m0": 3,
+      "d": 1,
+      "in_Chat": [
+        1,
+        0,
+        0
+      ],
+      "M2": [
+        "1"
+      ],
+      "in_plus": [
+        3,
+        1,
+        0
+      ],
+      "in_minus": [
+        2,
+        2,
+        0
+      ]
+    },
+    {
+      "label": "coordinate_relabelling",
+      "det": "-t**3",
+      "m0": 3,
+      "d": 1,
+      "in_Chat": [
+        1,
+        0,
+        0
+      ],
+      "M2": [
+        "1"
+      ],
+      "in_plus": [
+        3,
+        1,
+        0
+      ],
+      "in_minus": [
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "table5_witnesses": [
+    {
+      "k": 1,
+      "j": 0,
+      "in_Chat": [
+        0,
+        1,
+        0
+      ],
+      "m0": 1,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 1,
+      "j": 0,
+      "in_Chat": [
+        1,
+        0,
+        0
+      ],
+      "m0": 1,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 1,
+      "j": 1,
+      "in_Chat": [
+        0,
+        0,
+        0
+      ],
+      "m0": 2,
+      "d": 0,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 0,
+      "in_Chat": [
+        0,
+        2,
+        0
+      ],
+      "m0": 2,
+      "d": 2,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 0,
+      "in_Chat": [
+        1,
+        1,
+        0
+      ],
+      "m0": 2,
+      "d": 0,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 0,
+      "in_Chat": [
+        2,
+        0,
+        0
+      ],
+      "m0": 2,
+      "d": 2,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 1,
+      "in_Chat": [
+        0,
+        1,
+        0
+      ],
+      "m0": 3,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 1,
+      "in_Chat": [
+        1,
+        0,
+        0
+      ],
+      "m0": 3,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 2,
+      "j": 2,
+      "in_Chat": [
+        0,
+        0,
+        0
+      ],
+      "m0": 4,
+      "d": 0,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 0,
+      "in_Chat": [
+        0,
+        3,
+        0
+      ],
+      "m0": 3,
+      "d": 3,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 0,
+      "in_Chat": [
+        1,
+        2,
+        0
+      ],
+      "m0": 3,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 0,
+      "in_Chat": [
+        2,
+        1,
+        0
+      ],
+      "m0": 3,
+      "d": 1,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 0,
+      "in_Chat": [
+        3,
+        0,
+        0
+      ],
+      "m0": 3,
+      "d": 3,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 1,
+      "in_Chat": [
+        0,
+        2,
+        0
+      ],
+      "m0": 4,
+      "d": 2,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 1,
+      "in_Chat": [
+        1,
+        1,
+        0
+      ],
+      "m0": 4,
+      "d": 0,
+      "certificates_replayed": true
+    },
+    {
+      "k": 3,
+      "j": 1,
+      "in_Chat": [
+        2,
+        0,
+        0
+      ],
+      "m0": 4,
+      "d": 2,
+      "certificates_replayed": true
+    }
+  ],
+  "table5_exhaustiveness": {
+    "admissible_pairs": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "symbolic_zero_determinants": {
+      "j=2_det_M2": "0",
+      "j=3_det_M2": "0"
+    },
+    "n_table5_rows": 10,
+    "n_inertia_classes": 16
+  }
+}

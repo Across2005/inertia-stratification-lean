@@ -32,7 +32,7 @@ Local Theory at Singularities, and the Three-Region Theorem*）配套的形式�
 
 ## 未形式化的内容（placeholder 层为空）
 
-- 论文主定理 4.1（局部首项与切锥）与 5.1（双曲网的三分支定理）依赖特征值连续性与实代数几何，未在本仓库形式化，也未经机器验证。
+- 论文连续层面的主定理（定理 6.1 局部首项与切锥、定理 6.3 穿越跃迁、定理 7.3 双曲网三区域定理及第 8 节谱序列定理）依赖特征值连续性与实代数几何，未在 Lean 文件中形式化，也未声称经机器证明。
 - 「合同变换保持惯性」由 Sylvester 惯性定律承担，该定律未在此形式化；证书重放只核验「按主元序列累加出的符号计数等于所记惯性三元组」，不直接推出类型结论。
 - 多项式环上的一般恒等式只在样本点上核验，一般结论由论文证明承担。
 
@@ -49,7 +49,8 @@ Local Theory at Singularities, and the Three-Region Theorem*）配套的形式�
 论文中「已核验」的每一个数值结论都由随仓库存放的脚本重新计算：
 
 - `verify/run_verification.py`：从仓库根目录运行，退出码 0 表示全部通过；所存输出为 `verify/run_verification.out`。
-- `verify/modules/`：精确有理算术模块（合同消去与证书复算、穿越跃迁算例、亏秩三切锥、(2,2) 束算例、双曲网、滤链与谱序列、一般网实型判定）。
+- `verify/modules/`：精确有理算术模块（合同消去与证书复算、八个横截路径表与细化隔离区间、穿越跃迁与表 5 全部 16 种组合及配对穷尽性、扇区跃迁与奇异 $M_2$ 修订构型、亏秩三切锥、(2,2) 束算例、双曲网、滤链与谱序列、一般网实型判定，以及清单 D.5 对应的 `singularity_local.py` 和其 22 项单元测试）。
+- 附录 D 的清单 D.1–D.5 为完整核心模块（D.3、D.4 位于 `verify/modules/quadric_classify/`），清单 D.6–D.9 在论文中标为节选，未删节模块全部在 `verify/modules/` 中并由 `run_verification.py` 统一运行。
 - `verify/results/`：各模块写出的 JSON 结果。
 - `verify/README.md`：脚本与论文各节、各表之间的对应关系。
 

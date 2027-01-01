@@ -1,0 +1,174 @@
+{
+  "method": "hilbert_series",
+  "description": "h(n) = sum_j (-1)^j C(k,j) C(n-2j+k+1, k+1)；由尾部线性关系读出 d 与 g",
+  "cases": [
+    {
+      "k": 1,
+      "ambient": "P^2",
+      "hilbert_series": "(1-t^2)^1/(1-t)^3",
+      "degree": 2,
+      "arithmetic_genus": 0,
+      "tail_differences": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 2,
+      "ambient": "P^3",
+      "hilbert_series": "(1-t^2)^2/(1-t)^4",
+      "degree": 4,
+      "arithmetic_genus": 1,
+      "tail_differences": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 3,
+      "ambient": "P^4",
+      "hilbert_series": "(1-t^2)^3/(1-t)^5",
+      "degree": 8,
+      "arithmetic_genus": 5,
+      "tail_differences": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 4,
+      "ambient": "P^5",
+      "hilbert_series": "(1-t^2)^4/(1-t)^6",
+      "degree": 16,
+      "arithmetic_genus": 17,
+      "tail_differences": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 5,
+      "ambient": "P^6",
+      "hilbert_series": "(1-t^2)^5/(1-t)^7",
+      "degree": 32,
+      "arithmetic_genus": 49,
+      "tail_differences": [
+        32,
+        32,
+        32,
+        32
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 6,
+      "ambient": "P^7",
+      "hilbert_series": "(1-t^2)^6/(1-t)^8",
+      "degree": 64,
+      "arithmetic_genus": 129,
+      "tail_differences": [
+        64,
+        64,
+        64,
+        64
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 7,
+      "ambient": "P^8",
+      "hilbert_series": "(1-t^2)^7/(1-t)^9",
+      "degree": 128,
+      "arithmetic_genus": 321,
+      "tail_differences": [
+        128,
+        128,
+        128,
+        128
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 8,
+      "ambient": "P^9",
+      "hilbert_series": "(1-t^2)^8/(1-t)^10",
+      "degree": 256,
+      "arithmetic_genus": 769,
+      "tail_differences": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 9,
+      "ambient": "P^10",
+      "hilbert_series": "(1-t^2)^9/(1-t)^11",
+      "degree": 512,
+      "arithmetic_genus": 1793,
+      "tail_differences": [
+        512,
+        512,
+        512,
+        512
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 10,
+      "ambient": "P^11",
+      "hilbert_series": "(1-t^2)^10/(1-t)^12",
+      "degree": 1024,
+      "arithmetic_genus": 4097,
+      "tail_differences": [
+        1024,
+        1024,
+        1024,
+        1024
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 11,
+      "ambient": "P^12",
+      "hilbert_series": "(1-t^2)^11/(1-t)^13",
+      "degree": 2048,
+      "arithmetic_genus": 9217,
+      "tail_differences": [
+        2048,
+        2048,
+        2048,
+        2048
+      ],
+      "linear_tail_ok": true
+    },
+    {
+      "k": 12,
+      "ambient": "P^13",
+      "hilbert_series": "(1-t^2)^12/(1-t)^14",
+      "degree": 4096,
+      "arithmetic_genus": 20481,
+      "tail_differences": [
+        4096,
+        4096,
+        4096,
+        4096
+      ],
+      "linear_tail_ok": true
+    }
+  ]
+}

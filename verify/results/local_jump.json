@@ -1,0 +1,689 @@
+{
+  "theorem": "奇点处穿越跃迁的完全公式",
+  "cases": [
+    {
+      "name": "k=1 核上限制正定",
+      "status": "verified",
+      "corank": 1,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 1,
+      "inertia_plus": [
+        4,
+        0,
+        0
+      ],
+      "inertia_minus": [
+        3,
+        1,
+        0
+      ],
+      "jump": [
+        1,
+        -1,
+        0
+      ],
+      "jump_magnitude": 1,
+      "in_Aprime": [
+        3,
+        0,
+        0
+      ],
+      "in_Chat": [
+        1,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=1 核上限制负定",
+      "status": "verified",
+      "corank": 1,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 1,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        4,
+        0,
+        0
+      ],
+      "jump": [
+        -1,
+        1,
+        0
+      ],
+      "jump_magnitude": 1,
+      "in_Aprime": [
+        3,
+        0,
+        0
+      ],
+      "in_Chat": [
+        0,
+        1,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=1 核上限制为零",
+      "status": "verified",
+      "corank": 1,
+      "corank_Chat": 1,
+      "corank_M2": 0,
+      "root_multiplicity": 2,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        3,
+        1,
+        0
+      ],
+      "jump": [
+        0,
+        0,
+        0
+      ],
+      "jump_magnitude": 0,
+      "in_Aprime": [
+        3,
+        0,
+        0
+      ],
+      "in_Chat": [
+        0,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        1,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制正定",
+      "status": "verified",
+      "corank": 2,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 2,
+      "inertia_plus": [
+        4,
+        0,
+        0
+      ],
+      "inertia_minus": [
+        2,
+        2,
+        0
+      ],
+      "jump": [
+        2,
+        -2,
+        0
+      ],
+      "jump_magnitude": 2,
+      "in_Aprime": [
+        2,
+        0,
+        0
+      ],
+      "in_Chat": [
+        2,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制负定",
+      "status": "verified",
+      "corank": 2,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 2,
+      "inertia_plus": [
+        2,
+        2,
+        0
+      ],
+      "inertia_minus": [
+        4,
+        0,
+        0
+      ],
+      "jump": [
+        -2,
+        2,
+        0
+      ],
+      "jump_magnitude": 2,
+      "in_Aprime": [
+        2,
+        0,
+        0
+      ],
+      "in_Chat": [
+        0,
+        2,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制不定",
+      "status": "verified",
+      "corank": 2,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 2,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        3,
+        1,
+        0
+      ],
+      "jump": [
+        0,
+        0,
+        0
+      ],
+      "jump_magnitude": 0,
+      "in_Aprime": [
+        2,
+        0,
+        0
+      ],
+      "in_Chat": [
+        1,
+        1,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制不定（负）",
+      "status": "verified",
+      "corank": 2,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 2,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        3,
+        1,
+        0
+      ],
+      "jump": [
+        0,
+        0,
+        0
+      ],
+      "jump_magnitude": 0,
+      "in_Aprime": [
+        2,
+        0,
+        0
+      ],
+      "in_Chat": [
+        1,
+        1,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制为零",
+      "status": "verified",
+      "corank": 2,
+      "corank_Chat": 2,
+      "corank_M2": 0,
+      "root_multiplicity": 4,
+      "inertia_plus": [
+        2,
+        2,
+        0
+      ],
+      "inertia_minus": [
+        2,
+        2,
+        0
+      ],
+      "jump": [
+        0,
+        0,
+        0
+      ],
+      "jump_magnitude": 0,
+      "in_Aprime": [
+        2,
+        0,
+        0
+      ],
+      "in_Chat": [
+        0,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        2,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=2 核上限制亏一（M2 奇异）",
+      "status": "recursive",
+      "corank": 2,
+      "corank_Chat": 1,
+      "corank_M2": 1,
+      "dimension": 4,
+      "root_multiplicity": null,
+      "predict_multiplicity": 3,
+      "reason": "M2 奇异，限制束 (C|_{K2}, M2) 与定理同型；此处 det 恒为零"
+    },
+    {
+      "name": "k=3 核上限制正定",
+      "status": "verified",
+      "corank": 3,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 3,
+      "inertia_plus": [
+        4,
+        0,
+        0
+      ],
+      "inertia_minus": [
+        1,
+        3,
+        0
+      ],
+      "jump": [
+        3,
+        -3,
+        0
+      ],
+      "jump_magnitude": 3,
+      "in_Aprime": [
+        1,
+        0,
+        0
+      ],
+      "in_Chat": [
+        3,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=3 核上限制负定",
+      "status": "verified",
+      "corank": 3,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 3,
+      "inertia_plus": [
+        1,
+        3,
+        0
+      ],
+      "inertia_minus": [
+        4,
+        0,
+        0
+      ],
+      "jump": [
+        -3,
+        3,
+        0
+      ],
+      "jump_magnitude": 3,
+      "in_Aprime": [
+        1,
+        0,
+        0
+      ],
+      "in_Chat": [
+        0,
+        3,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=3 核上限制 (2,1,0)",
+      "status": "verified",
+      "corank": 3,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 3,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        2,
+        2,
+        0
+      ],
+      "jump": [
+        1,
+        -1,
+        0
+      ],
+      "jump_magnitude": 1,
+      "in_Aprime": [
+        1,
+        0,
+        0
+      ],
+      "in_Chat": [
+        2,
+        1,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=3 核上限制 (1,2,0)",
+      "status": "verified",
+      "corank": 3,
+      "corank_Chat": 0,
+      "corank_M2": 0,
+      "root_multiplicity": 3,
+      "inertia_plus": [
+        2,
+        2,
+        0
+      ],
+      "inertia_minus": [
+        3,
+        1,
+        0
+      ],
+      "jump": [
+        -1,
+        1,
+        0
+      ],
+      "jump_magnitude": 1,
+      "in_Aprime": [
+        1,
+        0,
+        0
+      ],
+      "in_Chat": [
+        1,
+        2,
+        0
+      ],
+      "in_negM2": [
+        0,
+        0,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=3 核上限制亏一",
+      "status": "verified",
+      "corank": 3,
+      "corank_Chat": 1,
+      "corank_M2": 0,
+      "root_multiplicity": 4,
+      "inertia_plus": [
+        3,
+        1,
+        0
+      ],
+      "inertia_minus": [
+        1,
+        3,
+        0
+      ],
+      "jump": [
+        2,
+        -2,
+        0
+      ],
+      "jump_magnitude": 2,
+      "in_Aprime": [
+        1,
+        0,
+        0
+      ],
+      "in_Chat": [
+        2,
+        0,
+        0
+      ],
+      "in_negM2": [
+        0,
+        1,
+        0
+      ],
+      "conditions": {
+        "multiplicity_matches": true,
+        "plus_matches": true,
+        "minus_matches": true,
+        "jump_matches": true,
+        "jump_antisymmetric": true,
+        "parity": true,
+        "bound": true,
+        "equality_iff_Chat_definite": true,
+        "multiplicity_le_n": true,
+        "certificates_replayed": true
+      }
+    },
+    {
+      "name": "k=3 核上限制亏二",
+      "status": "excluded_by_degree",
+      "corank": 3,
+      "corank_Chat": 2,
+      "corank_M2": 1,
+      "dimension": 4,
+      "predict_multiplicity": 5,
+      "reason": "k + j = 5 > n = 4，故 det(A*+tB) 恒为零"
+    }
+  ]
+}

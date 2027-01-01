@@ -38,6 +38,7 @@ PASS  corank 3, corank of the restriction 0: root multiplicity 3 = k + j
 PASS  corank 3, corank of the restriction 0: the two sides differ by (dp, -dp, 0), dp = -1
 PASS  corank 3, corank of the restriction 1: root multiplicity 4 = k + j
 PASS  corank 3, corank of the restriction 1: the two sides differ by (dp, -dp, 0), dp = 2
+PASS  for each of the 13 verified examples, exact Sturm root count proves t = 0 is the only root in (-1/1000, 1/1000), so the sampled inertias are the interval inertias
       verified examples: 13 of 15
       excluded: k=2 j=1 - M2 奇异，限制束 (C|_{K2}, M2) 与定理同型；此处 det 恒为零
       excluded: k=3 j=2 - k + j = 5 > n = 4，故 det(A*+tB) 恒为零
@@ -74,7 +75,7 @@ PASS  the chord reading reproduces the computed inertia at every sample point
 PASS  the only nonzero E^2 entries are E^2_{0,0}, E^2_{0,1}, E^2_{0,2}, E^2_{0,3} (got ['p0_q0', 'p0_q1', 'p0_q2', 'p0_q3'])
 PASS  all differentials of the spectral sequence are trivial
 PASS  b_0 = b_1 = b_2 = b_3 = 1 and b_n = 0 for n > 3
-PASS  check 1: b_2(L+) = b_0(V_R) + 1 with b_0(V_R) = 0 (paper: 1)
+PASS  check 1 (empty real base locus V_R): b_0(V_R) = 0 and b_2(L+) = 1, so b_2(L+) = b_0(V_R) + 1 = 1
 PASS  check 2: H_*(L+) = H_*(RP^3; Z/2)
       Omega_0: chi=1 boundary=['c1'] betti={'b0': 1, 'b1': 0, 'b2': 0}
       Omega_1: chi=1 boundary=['c2'] betti={'b0': 1, 'b1': 0, 'b2': 0}
@@ -89,10 +90,48 @@ PASS  net seed-20261206    smooth=True components=2 pseudolines=0 isolated=0
 PASS  net seed-20261207    smooth=True components=2 pseudolines=0 isolated=0
 PASS  net seed-20261208    smooth=True components=2 pseudolines=0 isolated=0
 
-=== Section 4 - the two configurations that pin down the revised statements
-PASS  sector configuration: j = 1 and the inertia of Chat = (2, 0, 0), so the retired formula p(Chat) - m(Chat) would give |dp| = 2
-PASS  sector configuration: the sector jump is |dp| = 1, governed by D|K2 = [1]; this is the revised Theorem 6.2(ii)
-PASS  singular M2 configuration: the multiplicity is 3 and the jump magnitude is 1, so m0 + d = 4 > 2k and the determinant does not vanish identically; this is the revised Proposition 6.8
+=== Section 5 - the eight transversal paths of four rational nets (Tables tab:nets and tab:net0)
+PASS  four nets are certified and each contributes exactly two paths (8 paths in total)
+PASS  net seed 20261205 contributes exactly two transversal paths
+PASS  seed 20261205 direction [1, 1]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261205 direction [1, 1]: all four jumps are (+/-1, -/+1, 0)
+PASS  seed 20261205 direction [2, 3]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261205 direction [2, 3]: all four jumps are (+/-1, -/+1, 0)
+PASS  net seed 20261206 contributes exactly two transversal paths
+PASS  seed 20261206 direction [1, 0]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261206 direction [1, 0]: all four jumps are (+/-1, -/+1, 0)
+PASS  seed 20261206 direction [2, 3]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261206 direction [2, 3]: all four jumps are (+/-1, -/+1, 0)
+PASS  net seed 20261207 contributes exactly two transversal paths
+PASS  seed 20261207 direction [1, 0]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261207 direction [1, 0]: all four jumps are (+/-1, -/+1, 0)
+PASS  seed 20261207 direction [1, 1]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261207 direction [1, 1]: all four jumps are (+/-1, -/+1, 0)
+PASS  net seed 20261208 contributes exactly two transversal paths
+PASS  seed 20261208 direction [1, 1]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261208 direction [1, 1]: all four jumps are (+/-1, -/+1, 0)
+PASS  seed 20261208 direction [2, 3]: 5 open intervals, certificate replay passes at all 15 sample points
+PASS  seed 20261208 direction [2, 3]: all four jumps are (+/-1, -/+1, 0)
+PASS  all eight inertia sequences agree with Table tab:nets row by row
+PASS  seed 20261205 generator A0 agrees with the matrix displayed in Section 5
+PASS  the displayed quartic discriminant of seed 20261205 agrees term by term
+PASS  path (1,1) quartic -290 s^4 + 63 s^3 + 676 s^2 - 299 s + 28 agrees
+PASS  path (1,1) isolating intervals agree with (-2,-1), (0,1/4), (1/4,1/3), (1,2)
+PASS  path (2,3) quartic -6180 s^4 + 1098 s^3 + 3998 s^2 - 746 s + 28 agrees
+PASS  path (2,3) isolating intervals agree with (-1,0), (0,1/8), (1/8,1/7), (1/2,1)
+PASS  the 15 rational sample points of Table tab:net0 (including the refined-interval fractions) agree exactly
+
+=== Section 6 - the revision configurations and Table 5 (nonsingular M_2)
+PASS  sector configuration: j = 1, Chat inertia (2,0,0), retired formula gives 2 while the sector jump is 1 (Theorem 6.2(ii))
+PASS  singular M2 configuration (A* = diag(1,-1,0,1)): k = 1, j = 1, det = -t^3, multiplicity 3, d = 1, m0 + d = 4 > 2k = 2 (Proposition 6.8)
+PASS  Table 5 row (k=2, j=1, nonsingular M2) [reviewer_matrix]: det = -t**3, m0 = 3, d = 1, M2 = ['1'], in(Chat) = [1, 0, 0]
+PASS  Table 5 row (k=2, j=1, nonsingular M2) [coordinate_relabelling]: det = -t**3, m0 = 3, d = 1, M2 = ['1'], in(Chat) = [1, 0, 0]
+PASS  both the reviewer's exact B (B_33=1, B_14=B_41=1) and its coordinate relabelling give m0=3, d=1, m0+d=4=2k
+PASS  all 16 (k, j, inertia of Chat) combinations of the ten rows of Table 5 are realized by certified witnesses on certified root-free intervals
+PASS  pair exhaustiveness for k <= 3: symbolic proof det(M_2) = 0 identically for k=3, j=2,3, so Table 5 covers exactly the admissible (k, j) pairs
+
+=== Appendix D - unit tests for singularity_local.py (Listing D.5)
+PASS  singularity_local unit tests: 22 tests run, 0 failures, 0 errors
 
 === summary
 all checks passed

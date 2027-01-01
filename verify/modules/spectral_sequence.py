@@ -175,7 +175,8 @@ def main():
     ss = spectral_sequence()
     b = ss["betti_Lplus"]
 
-    # (C1) b2(L+) = b0(V_R) + 1
+    # (C1) b2(L+) = b0(V_R) + 1, used only in the empty-base-locus case V_R = ∅
+    assert real_points == 0, real_points
     check1 = {"b2_Lplus": b.get(2, 0), "b0_VR": real_points,
               "b0_VR_plus_1": real_points + 1,
               "match": b.get(2, 0) == real_points + 1}
