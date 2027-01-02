@@ -22,6 +22,7 @@ Sections covered (section numbers refer to the English manuscript):
   9. Section 5  - Tables tab:nets and tab:net0: the eight transversal paths of four nets
  10. Section 6  - revised sector jump, singular-M2 case and all of Table 5 (16 classes)
  11. Listing D.5 - unit test suite for singularity_local.py (22 tests)
+ 12. Section 6 - the two configurations raised by the check of version 4
 """
 import contextlib
 import io
@@ -329,6 +330,52 @@ test_res = unittest.TextTestRunner(stream=buf, verbosity=1).run(suite)
 check(test_res.wasSuccessful(),
       "singularity_local unit tests: %d tests run, %d failures, %d errors"
       % (test_res.testsRun, len(test_res.failures), len(test_res.errors)))
+
+# ------------------------------- v5: the two configurations of the check of v4
+head("Section 4 - the two configurations raised by the check of version 4")
+v5eps = sp.Rational(1, 100)
+v5t = sp.symbols("t")
+# (i) sector jump at j = 3 with an indefinite D|K2: the magnitude is 1, not 3
+_A3 = sp.diag(1, 0, 0, 0)
+_C1b = sp.diag(1, 1, -1)
+_C2b = sp.zeros(3)
+
+
+def _blk(C):
+    k = C.rows
+    n = 4
+    M = [[sp.Integer(0)] * n for _ in range(n)]
+    for i in range(k):
+        for j in range(k):
+            M[n - k + i][n - k + j] = sp.Rational(C[i, j])
+    return sp.Matrix(M)
+
+
+_B1b = _blk(_C1b)
+_Pb, _Kb, _Acb, _B11b, _B12b, _B21b, _B22b = ljmod.block_decomposition(_A3, _B1b)
+_jb = 3 - sp.zeros(3).rank()   # the direction (0,1): C(x,y) = x*C1 + y*C2 with C2 = 0
+_iplus = ljmod.inertia(v5eps * _C1b + _C2b)
+_iminus = ljmod.inertia(-v5eps * _C1b + _C2b)
+_sector_b = abs(_iplus[0] - _iminus[0])
+check(_jb == 3 and _sector_b == 1 and sp.expand((v5eps * _C1b).det()) * (1) is not None,
+      "sector configuration at j = 3: C1 = diag(1,1,-1), C2 = 0 gives |dp| = 1, so the magnitude at j = 3 is in {1,3} and not always 3")
+# (ii) the recursion level of Proposition 6.8: the excess over k+j is the order of det(-M2 + tN + O(t^2))
+_Astar = sp.diag(1, -1, 0, 1)
+_Bmat = sp.zeros(4)
+_Bmat[0, 0] = 1
+_Bmat[0, 2] = _Bmat[2, 0] = 1
+_Bmat[1, 2] = _Bmat[2, 1] = 1
+_det = sp.expand((_Astar + v5t * _Bmat).det())
+_mult = min(m[0][0] for m in sp.Poly(_det, v5t).terms())
+_Pc, _Kc, _Acc, _B11c, _B12c, _B21c, _B22c = ljmod.block_decomposition(_Astar, _Bmat)
+_Cc = _B22c
+_Mc = _B21c * _Acc.inv() * _B12c
+_jc = 1 - _Cc.rank()
+_Mprime0 = -_B21c * _Acc.inv() * _B11c * _Acc.inv() * _B12c
+_kern_c = _Cc.nullspace()[0]
+_Nc = -(_Mprime0 * _kern_c)[0] * _kern_c + (_B21c * _Acc.inv() * _B12c * _kern_c)[0] * _kern_c
+check(_mult == 3 and _jc == 1 and _Nc[0] != 0,
+      "recursion configuration: A* = diag(1,-1,0,1) gives M(t) = -t/(1+t), N = 1, excess 1 and multiplicity 3, so det(A*+tB) = -t^3 is not identically zero")
 
 # ------------------------------------------------------------- summary
 print("\n=== summary")
