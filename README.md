@@ -72,10 +72,11 @@ Apache License 2.0，见 `LICENSE`。
 ## Citation and identifier
 
 - Paper page (aiXiv): <https://aixiv.online/abs/2701.00087>
-- PDF of the deposited version: <https://aixiv.online/pdf/2701.00087v4>
-- LaTeX source of the deposited version: <https://aixiv.online/src/2701.00087v4>
+- PDF of the deposited version: <https://aixiv.online/pdf/2701.00087v5>
+- LaTeX source of the deposited version: <https://aixiv.online/src/2701.00087v5>
 - BibTeX: <https://aixiv.online/bibtex/2701.00087>
-- Deposited version: v4; content hash of the deposited LaTeX source: `sha256:19ab6f4cc5da59508bc127302c9186c354fdbd64394e813221a4ac9dfcf01ba8`
+- Deposited version: v5; content hash of the deposited LaTeX source: `sha256:a15a7204498024908718d486853e0e2c3373ada9d1679fb9678f14fdcd11aea6`
+- Earlier deposited version: v4, `sha256:19ab6f4cc5da59508bc127302c9186c354fdbd64394e813221a4ac9dfcf01ba8` (2027-01-01T17:13:11Z)
 - Earlier deposited version: v3, `sha256:1cb22d5754bf297511cf670a8916256388ffa18c464726cf2fd776f9f23ec193` (2027-01-01T16:23:03Z)
 - Earlier deposited version: v2, `sha256:3958ce02b8cf7134e39df8ddb71e1daa885ab38ced49f3c37617bd386e35a3a7` (2027-01-01T08:51:45Z)
 - Earlier deposited version: v1, `sha256:4a32d02a6ea017d424f479f9a595d803d6a4fa16eb2b7a0f9726dd27e5e7fe8b` (2027-01-01T08:25:24Z)
